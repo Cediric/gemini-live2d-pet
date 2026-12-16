@@ -1,0 +1,2561 @@
+{
+  "version": 2,
+  "characterId": "ai-gemini",
+  "poses": {
+    "sit_edge": {
+      "id": "sit_edge",
+      "name": "Window Sit",
+      "nameZh": "坐窗口顶",
+      "description": "Sitting comfortably on a window titlebar with legs dangling over the edge",
+      "src": "./characters/ai-gemini/poses/sit_edge.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 117,
+        "y": 46,
+        "w": 597,
+        "h": 1070
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.58
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.58,
+        "scale": 0.9
+      },
+      "attachEdge": "top",
+      "motionPreset": "sit_edge",
+      "faceAnchor": {
+        "eyeCenterX": 0.49,
+        "eyeCenterY": 0.178,
+        "headTopY": 0.088,
+        "faceWidth": 0.145,
+        "neckY": 0.255,
+        "bodyCenterX": 0.485,
+        "bodyCenterY": 0.42
+      }
+    },
+    "peek_left": {
+      "id": "peek_left",
+      "name": "Peek Left Edge",
+      "nameZh": "左侧扒窗探头",
+      "description": "Clinging shyly to the left border of a window/screen and peeking rightward",
+      "src": "./characters/ai-gemini/poses/peek_left.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 130,
+        "y": 53,
+        "w": 548,
+        "h": 1058
+      },
+      "anchor": {
+        "x": 0.36,
+        "y": 0.5
+      },
+      "viewport": {
+        "anchorX": 0.42,
+        "anchorY": 0.52,
+        "scale": 0.9
+      },
+      "attachEdge": "left",
+      "motionPreset": "peek_left",
+      "faceAnchor": {
+        "eyeCenterX": 0.392,
+        "eyeCenterY": 0.178,
+        "headTopY": 0.09,
+        "faceWidth": 0.145,
+        "neckY": 0.252,
+        "bodyCenterX": 0.385,
+        "bodyCenterY": 0.425
+      }
+    },
+    "peek_right": {
+      "id": "peek_right",
+      "name": "Peek Right Edge",
+      "nameZh": "右侧扒窗探头",
+      "description": "Clinging shyly to the right border of a window/screen and peeking leftward",
+      "src": "./characters/ai-gemini/poses/peek_right.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 174,
+        "y": 53,
+        "w": 480,
+        "h": 1058
+      },
+      "anchor": {
+        "x": 0.64,
+        "y": 0.5
+      },
+      "viewport": {
+        "anchorX": 0.58,
+        "anchorY": 0.52,
+        "scale": 0.9
+      },
+      "attachEdge": "right",
+      "motionPreset": "peek_right",
+      "faceAnchor": {
+        "eyeCenterX": 0.59,
+        "eyeCenterY": 0.188,
+        "headTopY": 0.095,
+        "faceWidth": 0.145,
+        "neckY": 0.262,
+        "bodyCenterX": 0.595,
+        "bodyCenterY": 0.43
+      }
+    },
+    "peek_top": {
+      "id": "peek_top",
+      "name": "Peek Top Edge",
+      "nameZh": "趴窗托腮",
+      "description": "Resting elbows on top of a window titlebar/taskbar, chin propped in hands",
+      "src": "./characters/ai-gemini/poses/peek_top.png",
+      "width": 1024,
+      "height": 1024,
+      "bbox": {
+        "x": 69,
+        "y": 60,
+        "w": 889,
+        "h": 877
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.8379
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.74,
+        "scale": 0.74
+      },
+      "attachEdge": "top",
+      "motionPreset": "peek_top",
+      "faceAnchor": {
+        "eyeCenterX": 0.51,
+        "eyeCenterY": 0.365,
+        "headTopY": 0.175,
+        "faceWidth": 0.255,
+        "neckY": 0.53,
+        "bodyCenterX": 0.505,
+        "bodyCenterY": 0.69
+      }
+    },
+    "sleep_curl": {
+      "id": "sleep_curl",
+      "name": "Sleep Curl",
+      "nameZh": "蜷缩打盹",
+      "description": "Curled up like a cozy kitten napping peacefully on a window ledge or taskbar",
+      "src": "./characters/ai-gemini/poses/sleep_curl.png",
+      "width": 1152,
+      "height": 864,
+      "bbox": {
+        "x": 41,
+        "y": 122,
+        "w": 1068,
+        "h": 536
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.7396
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.88,
+        "scale": 0.88
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "sleep_curl",
+      "faceAnchor": {
+        "eyeCenterX": 0.268,
+        "eyeCenterY": 0.405,
+        "headTopY": 0.245,
+        "faceWidth": 0.165,
+        "neckY": 0.5,
+        "bodyCenterX": 0.475,
+        "bodyCenterY": 0.525
+      }
+    },
+    "grab_dangle": {
+      "id": "grab_dangle",
+      "name": "Grab Dangle",
+      "nameZh": "拎起晃悠",
+      "description": "Lifted gently in mid-air with curled cat paws and flustered blush",
+      "src": "./characters/ai-gemini/poses/grab_dangle.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 170,
+        "y": 46,
+        "w": 525,
+        "h": 1066
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.23
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.22,
+        "scale": 0.9
+      },
+      "attachEdge": "top",
+      "motionPreset": "grab_dangle",
+      "faceAnchor": {
+        "eyeCenterX": 0.495,
+        "eyeCenterY": 0.178,
+        "headTopY": 0.088,
+        "faceWidth": 0.145,
+        "neckY": 0.252,
+        "bodyCenterX": 0.495,
+        "bodyCenterY": 0.415
+      }
+    },
+    "float_hover": {
+      "id": "float_hover",
+      "name": "Starlight Hover",
+      "nameZh": "星光漂浮",
+      "description": "Weightless mid-air starlight hover & free 2D gliding flight across the desktop",
+      "src": "./characters/ai-gemini/poses/float_hover.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 68,
+        "y": 53,
+        "w": 726,
+        "h": 1049
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "scale": 0.9
+      },
+      "attachEdge": "none",
+      "motionPreset": "float_hover",
+      "faceAnchor": {
+        "eyeCenterX": 0.5,
+        "eyeCenterY": 0.185,
+        "headTopY": 0.09,
+        "faceWidth": 0.145,
+        "neckY": 0.26,
+        "bodyCenterX": 0.485,
+        "bodyCenterY": 0.42
+      }
+    },
+    "wave_cheer": {
+      "id": "wave_cheer",
+      "name": "Wave Cheer",
+      "nameZh": "元气招手",
+      "description": "Energetic raised-hand waving and cheering greeting beside the cursor",
+      "src": "./characters/ai-gemini/poses/wave_cheer.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 118,
+        "y": 54,
+        "w": 638,
+        "h": 1071
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9766
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.905,
+        "scale": 0.9
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "wave_cheer",
+      "faceAnchor": {
+        "eyeCenterX": 0.516,
+        "eyeCenterY": 0.178,
+        "headTopY": 0.09,
+        "faceWidth": 0.145,
+        "neckY": 0.255,
+        "bodyCenterX": 0.505,
+        "bodyCenterY": 0.42
+      }
+    },
+    "tea_snack": {
+      "id": "tea_snack",
+      "name": "Starlight Tea & Snack",
+      "nameZh": "喝奶茶吃零食",
+      "description": "Holding lavender starry boba milk tea and nibbling a golden star macaron",
+      "src": "./characters/ai-gemini/poses/tea_snack.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 113,
+        "y": 47,
+        "w": 639,
+        "h": 1069
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9688
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.905,
+        "scale": 0.9
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "tea_snack",
+      "faceAnchor": {
+        "eyeCenterX": 0.495,
+        "eyeCenterY": 0.175,
+        "headTopY": 0.088,
+        "faceWidth": 0.145,
+        "neckY": 0.25,
+        "bodyCenterX": 0.49,
+        "bodyCenterY": 0.415
+      }
+    },
+    "study_read": {
+      "id": "study_read",
+      "name": "Magic Study Notebook",
+      "nameZh": "魔法笔记",
+      "description": "Holding an open starry magic notebook and thoughtfully tapping a star pen to cheek",
+      "src": "./characters/ai-gemini/poses/study_read.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 110,
+        "y": 47,
+        "w": 635,
+        "h": 1069
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9688
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.905,
+        "scale": 0.9
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "study_read",
+      "faceAnchor": {
+        "eyeCenterX": 0.495,
+        "eyeCenterY": 0.172,
+        "headTopY": 0.088,
+        "faceWidth": 0.145,
+        "neckY": 0.248,
+        "bodyCenterX": 0.495,
+        "bodyCenterY": 0.415
+      }
+    },
+    "loli_sit": {
+      "id": "loli_sit",
+      "name": "Loli W-Sit",
+      "nameZh": "萝莉坐（鸭子坐）",
+      "description": "Sitting cutely in a cozy W-sit flush on a window titlebar or taskbar",
+      "src": "./characters/ai-gemini/poses/loli_sit.png",
+      "width": 1024,
+      "height": 1024,
+      "bbox": {
+        "x": 79,
+        "y": 58,
+        "w": 878,
+        "h": 892
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9277
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.88,
+        "scale": 0.86
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "loli_sit",
+      "faceAnchor": {
+        "eyeCenterX": 0.508,
+        "eyeCenterY": 0.252,
+        "headTopY": 0.135,
+        "faceWidth": 0.165,
+        "neckY": 0.355,
+        "bodyCenterX": 0.5,
+        "bodyCenterY": 0.54
+      }
+    },
+    "loli_sit_barefoot": {
+      "id": "loli_sit_barefoot",
+      "name": "Barefoot Loli W-Sit",
+      "nameZh": "赤足萝莉坐",
+      "description": "Sitting barefoot in a starry sheer dress on a window titlebar or taskbar",
+      "src": "./characters/ai-gemini/poses/loli_sit_barefoot.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 31,
+        "y": 68,
+        "w": 770,
+        "h": 804
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.7569
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.88,
+        "scale": 0.9
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "loli_sit_barefoot",
+      "faceAnchor": {
+        "eyeCenterX": 0.506,
+        "eyeCenterY": 0.226,
+        "headTopY": 0.115,
+        "faceWidth": 0.18,
+        "neckY": 0.315,
+        "bodyCenterX": 0.505,
+        "bodyCenterY": 0.48
+      }
+    },
+    "stretch_cat": {
+      "id": "stretch_cat",
+      "name": "Big Cat Stretch",
+      "nameZh": "猫猫伸懒腰",
+      "description": "Stretching both arms high overhead with a happy closed-eye cat smile",
+      "src": "./characters/ai-gemini/poses/stretch_cat.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 180,
+        "y": 51,
+        "w": 582,
+        "h": 1071
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.974
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.9,
+        "scale": 0.9
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "stretch_cat",
+      "faceAnchor": {
+        "eyeCenterX": 0.49,
+        "eyeCenterY": 0.215,
+        "headTopY": 0.13,
+        "faceWidth": 0.135,
+        "neckY": 0.285,
+        "bodyCenterX": 0.49,
+        "bodyCenterY": 0.44
+      }
+    },
+    "fly_dash": {
+      "id": "fly_dash",
+      "name": "Starlight Fly Dash",
+      "nameZh": "星光疾飞",
+      "description": "Dynamic forward-leaning mid-air starlight flight with hair and ribbons streaming in the wind",
+      "src": "./characters/ai-gemini/poses/fly_dash.png",
+      "width": 1024,
+      "height": 1024,
+      "bbox": {
+        "x": 78,
+        "y": 51,
+        "w": 912,
+        "h": 937
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "scale": 0.9
+      },
+      "attachEdge": "none",
+      "motionPreset": "fly_dash",
+      "faceAnchor": {
+        "eyeCenterX": 0.65,
+        "eyeCenterY": 0.215,
+        "headTopY": 0.11,
+        "faceWidth": 0.13,
+        "neckY": 0.29,
+        "bodyCenterX": 0.56,
+        "bodyCenterY": 0.4
+      }
+    },
+    "walk_skip": {
+      "id": "walk_skip",
+      "name": "Lively Walk Skip",
+      "nameZh": "元气漫步",
+      "description": "Lively mid-stride skipping walk along the taskbar or window titlebar",
+      "src": "./characters/ai-gemini/poses/walk_skip.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 86,
+        "y": 47,
+        "w": 608,
+        "h": 1071
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9705
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.9,
+        "scale": 0.9
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "walk_skip",
+      "faceAnchor": {
+        "eyeCenterX": 0.544,
+        "eyeCenterY": 0.176,
+        "headTopY": 0.088,
+        "faceWidth": 0.145,
+        "neckY": 0.25,
+        "bodyCenterX": 0.525,
+        "bodyCenterY": 0.415
+      }
+    },
+    "sit_edge_barefoot": {
+      "id": "sit_edge_barefoot",
+      "name": "Barefoot Window Sit",
+      "nameZh": "赤足坐窗口顶",
+      "description": "Sitting comfortably on a window titlebar in the starry sheer sundress with bare feet dangling",
+      "src": "./characters/ai-gemini/poses/sit_edge_barefoot.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 118,
+        "y": 46,
+        "w": 568,
+        "h": 1050
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.58
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.58,
+        "scale": 0.9
+      },
+      "attachEdge": "top",
+      "motionPreset": "sit_edge_barefoot",
+      "faceAnchor": {
+        "eyeCenterX": 0.488,
+        "eyeCenterY": 0.176,
+        "headTopY": 0.088,
+        "faceWidth": 0.145,
+        "neckY": 0.252,
+        "bodyCenterX": 0.505,
+        "bodyCenterY": 0.415
+      }
+    },
+    "sit_edge_hoodie": {
+      "id": "sit_edge_hoodie",
+      "name": "Hoodie Window Sit",
+      "nameZh": "卫衣坐窗口顶",
+      "description": "Sitting comfortably on a window titlebar in the Starlight Geek Hoodie and striped socks with legs dangling",
+      "src": "./characters/ai-gemini/poses/sit_edge_hoodie.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 118,
+        "y": 46,
+        "w": 582,
+        "h": 1070
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.58
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.58,
+        "scale": 0.9
+      },
+      "attachEdge": "top",
+      "motionPreset": "sit_edge_hoodie",
+      "faceAnchor": {
+        "eyeCenterX": 0.485,
+        "eyeCenterY": 0.176,
+        "headTopY": 0.088,
+        "faceWidth": 0.145,
+        "neckY": 0.252,
+        "bodyCenterX": 0.5,
+        "bodyCenterY": 0.415
+      }
+    },
+    "sleep_curl_pajamas": {
+      "id": "sleep_curl_pajamas",
+      "name": "Pajamas Sleep Curl",
+      "nameZh": "睡衣蜷缩打盹",
+      "description": "Curled up napping peacefully in starry cat pajamas and plush cat slippers on a window ledge or taskbar",
+      "src": "./characters/ai-gemini/poses/sleep_curl_pajamas.png",
+      "width": 1152,
+      "height": 864,
+      "bbox": {
+        "x": 41,
+        "y": 123,
+        "w": 1069,
+        "h": 527
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.735
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.88,
+        "scale": 0.88
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "sleep_curl_pajamas",
+      "faceAnchor": {
+        "eyeCenterX": 0.268,
+        "eyeCenterY": 0.405,
+        "headTopY": 0.245,
+        "faceWidth": 0.165,
+        "neckY": 0.5,
+        "bodyCenterX": 0.485,
+        "bodyCenterY": 0.52
+      }
+    },
+    "tea_snack_maid": {
+      "id": "tea_snack_maid",
+      "name": "Maid Tea & Snack",
+      "nameZh": "女仆茶会零食",
+      "description": "Holding starry boba milk tea and nibbling a golden star cookie in the Celestial Tea Maid outfit",
+      "src": "./characters/ai-gemini/poses/tea_snack_maid.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 111,
+        "y": 45,
+        "w": 641,
+        "h": 1072
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9696
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.905,
+        "scale": 0.9
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "tea_snack_maid",
+      "faceAnchor": {
+        "eyeCenterX": 0.495,
+        "eyeCenterY": 0.172,
+        "headTopY": 0.088,
+        "faceWidth": 0.145,
+        "neckY": 0.25,
+        "bodyCenterX": 0.495,
+        "bodyCenterY": 0.415
+      }
+    },
+    "ceiling_swing": {
+      "id": "ceiling_swing",
+      "name": "Starlight Ceiling Swing",
+      "nameZh": "屏幕顶星光秋千",
+      "description": "Swinging joyfully from a golden-lavender starry swing anchored flush to the top edge of the monitor",
+      "src": "./characters/ai-gemini/poses/ceiling_swing.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 82,
+        "y": 0,
+        "w": 705,
+        "h": 1101
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.0,
+        "scale": 0.86
+      },
+      "attachEdge": "top",
+      "motionPreset": "ceiling_swing",
+      "faceAnchor": {
+        "eyeCenterX": 0.525,
+        "eyeCenterY": 0.255,
+        "headTopY": 0.16,
+        "faceWidth": 0.165,
+        "neckY": 0.335,
+        "bodyCenterX": 0.51,
+        "bodyCenterY": 0.49
+      }
+    },
+    "goofy_tease": {
+      "id": "goofy_tease",
+      "name": "Goofy Tease",
+      "nameZh": "搞怪鬼脸",
+      "description": "Playful cheeky wink and tongue-out tease pose with peace sign and sassy curled cat tail",
+      "src": "./characters/ai-gemini/poses/goofy_tease.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 88,
+        "y": 39,
+        "w": 703,
+        "h": 1087
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9774
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.9,
+        "scale": 0.9
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "goofy_tease",
+      "faceAnchor": {
+        "eyeCenterX": 0.525,
+        "eyeCenterY": 0.182,
+        "headTopY": 0.085,
+        "faceWidth": 0.155,
+        "neckY": 0.258,
+        "bodyCenterX": 0.505,
+        "bodyCenterY": 0.425
+      }
+    },
+    "loli_sit_cozy_knit": {
+      "id": "loli_sit_cozy_knit",
+      "name": "Cozy Knit Barefoot Loli W-Sit",
+      "nameZh": "针织赤足萝莉坐",
+      "description": "Sitting barefoot in the Cozy Knit sweater in a cozy W-sit flush on a ledge or taskbar",
+      "src": "./characters/ai-gemini/poses/loli_sit_cozy_knit.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 42,
+        "y": 86,
+        "w": 780,
+        "h": 994
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9375
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.88,
+        "scale": 0.88
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "loli_sit",
+      "faceAnchor": {
+        "eyeCenterX": 0.505,
+        "eyeCenterY": 0.235,
+        "headTopY": 0.12,
+        "faceWidth": 0.172,
+        "neckY": 0.325,
+        "bodyCenterX": 0.502,
+        "bodyCenterY": 0.5
+      }
+    },
+    "loli_sit_hoodie": {
+      "id": "loli_sit_hoodie",
+      "name": "Hoodie Loli W-Sit",
+      "nameZh": "卫衣萝莉坐",
+      "description": "Sitting cutely in the Starlight Geek Hoodie in a cozy W-sit flush on a ledge or taskbar",
+      "src": "./characters/ai-gemini/poses/loli_sit_hoodie.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 26,
+        "y": 94,
+        "w": 812,
+        "h": 981
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9332
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.88,
+        "scale": 0.88
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "loli_sit",
+      "faceAnchor": {
+        "eyeCenterX": 0.499,
+        "eyeCenterY": 0.276,
+        "headTopY": 0.16,
+        "faceWidth": 0.174,
+        "neckY": 0.367,
+        "bodyCenterX": 0.499,
+        "bodyCenterY": 0.527
+      }
+    },
+    "loli_sit_pajamas": {
+      "id": "loli_sit_pajamas",
+      "name": "Pajamas Loli W-Sit",
+      "nameZh": "睡衣萝莉坐",
+      "description": "Sitting cutely in the Astral Cat Pajamas in a cozy W-sit flush on a ledge or taskbar",
+      "src": "./characters/ai-gemini/poses/loli_sit_pajamas.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 37,
+        "y": 119,
+        "w": 791,
+        "h": 901
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.8854
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.88,
+        "scale": 0.88
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "loli_sit",
+      "faceAnchor": {
+        "eyeCenterX": 0.499,
+        "eyeCenterY": 0.279,
+        "headTopY": 0.176,
+        "faceWidth": 0.154,
+        "neckY": 0.359,
+        "bodyCenterX": 0.499,
+        "bodyCenterY": 0.528
+      }
+    },
+    "loli_sit_sailor": {
+      "id": "loli_sit_sailor",
+      "name": "Sailor Loli W-Sit",
+      "nameZh": "水手服萝莉坐",
+      "description": "Sitting cutely in the Prism Star Sailor uniform in a cozy W-sit flush on a ledge or taskbar",
+      "src": "./characters/ai-gemini/poses/loli_sit_sailor.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 62,
+        "y": 102,
+        "w": 740,
+        "h": 968
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9288
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.88,
+        "scale": 0.88
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "loli_sit",
+      "faceAnchor": {
+        "eyeCenterX": 0.5,
+        "eyeCenterY": 0.277,
+        "headTopY": 0.16,
+        "faceWidth": 0.175,
+        "neckY": 0.369,
+        "bodyCenterX": 0.499,
+        "bodyCenterY": 0.527
+      }
+    },
+    "loli_sit_maid": {
+      "id": "loli_sit_maid",
+      "name": "Maid Loli W-Sit",
+      "nameZh": "女仆萝莉坐",
+      "description": "Sitting cutely in the Celestial Tea Maid outfit in a cozy W-sit flush on a ledge or taskbar",
+      "src": "./characters/ai-gemini/poses/loli_sit_maid.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 35,
+        "y": 89,
+        "w": 794,
+        "h": 986
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9332
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.88,
+        "scale": 0.88
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "loli_sit",
+      "faceAnchor": {
+        "eyeCenterX": 0.499,
+        "eyeCenterY": 0.28,
+        "headTopY": 0.136,
+        "faceWidth": 0.215,
+        "neckY": 0.392,
+        "bodyCenterX": 0.499,
+        "bodyCenterY": 0.529
+      }
+    },
+    "loli_sit_winter": {
+      "id": "loli_sit_winter",
+      "name": "Winter Loli W-Sit",
+      "nameZh": "冬装萝莉坐",
+      "description": "Sitting cutely in the Nebula Fur Winter cloak in a cozy W-sit flush on a ledge or taskbar",
+      "src": "./characters/ai-gemini/poses/loli_sit_winter.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 34,
+        "y": 87,
+        "w": 797,
+        "h": 985
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9306
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.88,
+        "scale": 0.88
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "loli_sit",
+      "faceAnchor": {
+        "eyeCenterX": 0.53,
+        "eyeCenterY": 0.266,
+        "headTopY": 0.174,
+        "faceWidth": 0.138,
+        "neckY": 0.338,
+        "bodyCenterX": 0.515,
+        "bodyCenterY": 0.52
+      }
+    },
+    "sit_edge_cozy_knit": {
+      "id": "sit_edge_cozy_knit",
+      "name": "Cozy Knit Barefoot Window Sit",
+      "nameZh": "针织赤足坐窗口顶",
+      "description": "Sitting on a window titlebar in the Cozy Knit sweater with bare feet dangling",
+      "src": "./characters/ai-gemini/poses/sit_edge_cozy_knit.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 119,
+        "y": 46,
+        "w": 567,
+        "h": 1050
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.58
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.58,
+        "scale": 0.9
+      },
+      "attachEdge": "top",
+      "motionPreset": "sit_edge",
+      "faceAnchor": {
+        "eyeCenterX": 0.49,
+        "eyeCenterY": 0.176,
+        "headTopY": 0.088,
+        "faceWidth": 0.145,
+        "neckY": 0.252,
+        "bodyCenterX": 0.495,
+        "bodyCenterY": 0.418
+      }
+    },
+    "sit_edge_pajamas": {
+      "id": "sit_edge_pajamas",
+      "name": "Pajamas Window Sit",
+      "nameZh": "睡衣坐窗口顶",
+      "description": "Sitting on a window titlebar in the Astral Cat Pajamas with cat slippers dangling",
+      "src": "./characters/ai-gemini/poses/sit_edge_pajamas.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 118,
+        "y": 46,
+        "w": 604,
+        "h": 1053
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.58
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.58,
+        "scale": 0.9
+      },
+      "attachEdge": "top",
+      "motionPreset": "sit_edge",
+      "faceAnchor": {
+        "eyeCenterX": 0.49,
+        "eyeCenterY": 0.176,
+        "headTopY": 0.088,
+        "faceWidth": 0.145,
+        "neckY": 0.252,
+        "bodyCenterX": 0.495,
+        "bodyCenterY": 0.418
+      }
+    },
+    "sit_edge_sailor": {
+      "id": "sit_edge_sailor",
+      "name": "Sailor Window Sit",
+      "nameZh": "水手服坐窗口顶",
+      "description": "Sitting on a window titlebar in the Prism Star Sailor uniform with legs dangling",
+      "src": "./characters/ai-gemini/poses/sit_edge_sailor.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 118,
+        "y": 46,
+        "w": 577,
+        "h": 1060
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.58
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.58,
+        "scale": 0.9
+      },
+      "attachEdge": "top",
+      "motionPreset": "sit_edge",
+      "faceAnchor": {
+        "eyeCenterX": 0.49,
+        "eyeCenterY": 0.176,
+        "headTopY": 0.088,
+        "faceWidth": 0.145,
+        "neckY": 0.252,
+        "bodyCenterX": 0.495,
+        "bodyCenterY": 0.418
+      }
+    },
+    "sit_edge_maid": {
+      "id": "sit_edge_maid",
+      "name": "Maid Window Sit",
+      "nameZh": "女仆坐窗口顶",
+      "description": "Sitting on a window titlebar in the Celestial Tea Maid outfit with legs dangling",
+      "src": "./characters/ai-gemini/poses/sit_edge_maid.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 118,
+        "y": 44,
+        "w": 578,
+        "h": 1070
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.58
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.58,
+        "scale": 0.9
+      },
+      "attachEdge": "top",
+      "motionPreset": "sit_edge",
+      "faceAnchor": {
+        "eyeCenterX": 0.486,
+        "eyeCenterY": 0.181,
+        "headTopY": 0.087,
+        "faceWidth": 0.154,
+        "neckY": 0.261,
+        "bodyCenterX": 0.493,
+        "bodyCenterY": 0.421
+      }
+    },
+    "sit_edge_winter": {
+      "id": "sit_edge_winter",
+      "name": "Winter Window Sit",
+      "nameZh": "冬装坐窗口顶",
+      "description": "Sitting on a window titlebar in the Nebula Fur Winter cloak with boots dangling",
+      "src": "./characters/ai-gemini/poses/sit_edge_winter.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 119,
+        "y": 46,
+        "w": 580,
+        "h": 1069
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.58
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.58,
+        "scale": 0.9
+      },
+      "attachEdge": "top",
+      "motionPreset": "sit_edge",
+      "faceAnchor": {
+        "eyeCenterX": 0.49,
+        "eyeCenterY": 0.176,
+        "headTopY": 0.088,
+        "faceWidth": 0.145,
+        "neckY": 0.252,
+        "bodyCenterX": 0.495,
+        "bodyCenterY": 0.418
+      }
+    },
+    "sleep_curl_barefoot": {
+      "id": "sleep_curl_barefoot",
+      "name": "Barefoot Sleep Curl",
+      "nameZh": "星纱赤足打盹",
+      "description": "Curled up napping peacefully in the Starlight Barefoot sundress",
+      "src": "./characters/ai-gemini/poses/sleep_curl_barefoot.png",
+      "width": 1152,
+      "height": 864,
+      "bbox": {
+        "x": 41,
+        "y": 124,
+        "w": 1063,
+        "h": 525
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.7326
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.88,
+        "scale": 0.88
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "sleep_curl",
+      "faceAnchor": {
+        "eyeCenterX": 0.292,
+        "eyeCenterY": 0.451,
+        "headTopY": 0.291,
+        "faceWidth": 0.165,
+        "neckY": 0.546,
+        "bodyCenterX": 0.493,
+        "bodyCenterY": 0.586
+      }
+    },
+    "sleep_curl_cozy_knit": {
+      "id": "sleep_curl_cozy_knit",
+      "name": "Cozy Knit Sleep Curl",
+      "nameZh": "针织赤足打盹",
+      "description": "Curled up napping peacefully in the Cozy Knit barefoot sweater",
+      "src": "./characters/ai-gemini/poses/sleep_curl_cozy_knit.png",
+      "width": 1152,
+      "height": 864,
+      "bbox": {
+        "x": 41,
+        "y": 124,
+        "w": 1057,
+        "h": 525
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.7303
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.88,
+        "scale": 0.88
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "sleep_curl",
+      "faceAnchor": {
+        "eyeCenterX": 0.283,
+        "eyeCenterY": 0.436,
+        "headTopY": 0.276,
+        "faceWidth": 0.165,
+        "neckY": 0.531,
+        "bodyCenterX": 0.488,
+        "bodyCenterY": 0.571
+      }
+    },
+    "sleep_curl_hoodie": {
+      "id": "sleep_curl_hoodie",
+      "name": "Hoodie Sleep Curl",
+      "nameZh": "卫衣蜷缩打盹",
+      "description": "Curled up napping peacefully in the Starlight Geek Hoodie",
+      "src": "./characters/ai-gemini/poses/sleep_curl_hoodie.png",
+      "width": 1152,
+      "height": 864,
+      "bbox": {
+        "x": 41,
+        "y": 124,
+        "w": 1073,
+        "h": 526
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.7326
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.88,
+        "scale": 0.88
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "sleep_curl",
+      "faceAnchor": {
+        "eyeCenterX": 0.27,
+        "eyeCenterY": 0.445,
+        "headTopY": 0.285,
+        "faceWidth": 0.165,
+        "neckY": 0.54,
+        "bodyCenterX": 0.481,
+        "bodyCenterY": 0.58
+      }
+    },
+    "sleep_curl_sailor": {
+      "id": "sleep_curl_sailor",
+      "name": "Sailor Sleep Curl",
+      "nameZh": "水手服蜷缩打盹",
+      "description": "Curled up napping peacefully in the Prism Star Sailor uniform",
+      "src": "./characters/ai-gemini/poses/sleep_curl_sailor.png",
+      "width": 1152,
+      "height": 864,
+      "bbox": {
+        "x": 41,
+        "y": 124,
+        "w": 1067,
+        "h": 525
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.7303
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.88,
+        "scale": 0.88
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "sleep_curl",
+      "faceAnchor": {
+        "eyeCenterX": 0.271,
+        "eyeCenterY": 0.445,
+        "headTopY": 0.285,
+        "faceWidth": 0.165,
+        "neckY": 0.54,
+        "bodyCenterX": 0.482,
+        "bodyCenterY": 0.58
+      }
+    },
+    "sleep_curl_maid": {
+      "id": "sleep_curl_maid",
+      "name": "Maid Sleep Curl",
+      "nameZh": "女仆蜷缩打盹",
+      "description": "Curled up napping peacefully in the Celestial Tea Maid outfit",
+      "src": "./characters/ai-gemini/poses/sleep_curl_maid.png",
+      "width": 1152,
+      "height": 864,
+      "bbox": {
+        "x": 41,
+        "y": 124,
+        "w": 1072,
+        "h": 585
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.7396
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.88,
+        "scale": 0.88
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "sleep_curl",
+      "faceAnchor": {
+        "eyeCenterX": 0.271,
+        "eyeCenterY": 0.448,
+        "headTopY": 0.288,
+        "faceWidth": 0.165,
+        "neckY": 0.543,
+        "bodyCenterX": 0.482,
+        "bodyCenterY": 0.583
+      }
+    },
+    "sleep_curl_winter": {
+      "id": "sleep_curl_winter",
+      "name": "Winter Sleep Curl",
+      "nameZh": "冬装蜷缩打盹",
+      "description": "Curled up napping peacefully in the warm Nebula Fur Winter cloak",
+      "src": "./characters/ai-gemini/poses/sleep_curl_winter.png",
+      "width": 1152,
+      "height": 864,
+      "bbox": {
+        "x": 41,
+        "y": 124,
+        "w": 1071,
+        "h": 534
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.7396
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.88,
+        "scale": 0.88
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "sleep_curl",
+      "faceAnchor": {
+        "eyeCenterX": 0.278,
+        "eyeCenterY": 0.45,
+        "headTopY": 0.29,
+        "faceWidth": 0.165,
+        "neckY": 0.545,
+        "bodyCenterX": 0.485,
+        "bodyCenterY": 0.585
+      }
+    },
+    "ceiling_swing_barefoot": {
+      "id": "ceiling_swing_barefoot",
+      "name": "Barefoot Ceiling Swing",
+      "nameZh": "星纱赤足荡秋千",
+      "description": "Swinging joyfully from the top of the monitor in the Starlight Barefoot sundress",
+      "src": "./characters/ai-gemini/poses/ceiling_swing_barefoot.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 90,
+        "y": 0,
+        "w": 697,
+        "h": 1078
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.0,
+        "scale": 0.86
+      },
+      "attachEdge": "top",
+      "motionPreset": "ceiling_swing",
+      "faceAnchor": {
+        "eyeCenterX": 0.53,
+        "eyeCenterY": 0.257,
+        "headTopY": 0.179,
+        "faceWidth": 0.128,
+        "neckY": 0.321,
+        "bodyCenterX": 0.516,
+        "bodyCenterY": 0.488
+      }
+    },
+    "ceiling_swing_cozy_knit": {
+      "id": "ceiling_swing_cozy_knit",
+      "name": "Cozy Knit Ceiling Swing",
+      "nameZh": "针织赤足荡秋千",
+      "description": "Swinging joyfully from the top of the monitor in the Cozy Knit barefoot sweater",
+      "src": "./characters/ai-gemini/poses/ceiling_swing_cozy_knit.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 91,
+        "y": 0,
+        "w": 696,
+        "h": 1084
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.0,
+        "scale": 0.86
+      },
+      "attachEdge": "top",
+      "motionPreset": "ceiling_swing",
+      "faceAnchor": {
+        "eyeCenterX": 0.532,
+        "eyeCenterY": 0.257,
+        "headTopY": 0.174,
+        "faceWidth": 0.136,
+        "neckY": 0.325,
+        "bodyCenterX": 0.517,
+        "bodyCenterY": 0.488
+      }
+    },
+    "ceiling_swing_hoodie": {
+      "id": "ceiling_swing_hoodie",
+      "name": "Hoodie Ceiling Swing",
+      "nameZh": "卫衣荡秋千",
+      "description": "Swinging joyfully from the top of the monitor in the Starlight Geek Hoodie",
+      "src": "./characters/ai-gemini/poses/ceiling_swing_hoodie.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 82,
+        "y": 0,
+        "w": 705,
+        "h": 1101
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.0,
+        "scale": 0.86
+      },
+      "attachEdge": "top",
+      "motionPreset": "ceiling_swing",
+      "faceAnchor": {
+        "eyeCenterX": 0.529,
+        "eyeCenterY": 0.257,
+        "headTopY": 0.179,
+        "faceWidth": 0.128,
+        "neckY": 0.321,
+        "bodyCenterX": 0.515,
+        "bodyCenterY": 0.488
+      }
+    },
+    "ceiling_swing_pajamas": {
+      "id": "ceiling_swing_pajamas",
+      "name": "Pajamas Ceiling Swing",
+      "nameZh": "睡衣荡秋千",
+      "description": "Swinging joyfully from the top of the monitor in the Astral Cat Pajamas",
+      "src": "./characters/ai-gemini/poses/ceiling_swing_pajamas.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 77,
+        "y": 0,
+        "w": 710,
+        "h": 1090
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.0,
+        "scale": 0.86
+      },
+      "attachEdge": "top",
+      "motionPreset": "ceiling_swing",
+      "faceAnchor": {
+        "eyeCenterX": 0.532,
+        "eyeCenterY": 0.257,
+        "headTopY": 0.174,
+        "faceWidth": 0.136,
+        "neckY": 0.325,
+        "bodyCenterX": 0.517,
+        "bodyCenterY": 0.488
+      }
+    },
+    "ceiling_swing_sailor": {
+      "id": "ceiling_swing_sailor",
+      "name": "Sailor Ceiling Swing",
+      "nameZh": "水手服荡秋千",
+      "description": "Swinging joyfully from the top of the monitor in the Prism Star Sailor uniform",
+      "src": "./characters/ai-gemini/poses/ceiling_swing_sailor.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 85,
+        "y": 0,
+        "w": 702,
+        "h": 1096
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.0,
+        "scale": 0.86
+      },
+      "attachEdge": "top",
+      "motionPreset": "ceiling_swing",
+      "faceAnchor": {
+        "eyeCenterX": 0.532,
+        "eyeCenterY": 0.256,
+        "headTopY": 0.174,
+        "faceWidth": 0.136,
+        "neckY": 0.324,
+        "bodyCenterX": 0.517,
+        "bodyCenterY": 0.488
+      }
+    },
+    "ceiling_swing_maid": {
+      "id": "ceiling_swing_maid",
+      "name": "Maid Ceiling Swing",
+      "nameZh": "女仆荡秋千",
+      "description": "Swinging joyfully from the top of the monitor in the Celestial Tea Maid outfit",
+      "src": "./characters/ai-gemini/poses/ceiling_swing_maid.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 88,
+        "y": 0,
+        "w": 699,
+        "h": 1093
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.0,
+        "scale": 0.86
+      },
+      "attachEdge": "top",
+      "motionPreset": "ceiling_swing",
+      "faceAnchor": {
+        "eyeCenterX": 0.528,
+        "eyeCenterY": 0.258,
+        "headTopY": 0.179,
+        "faceWidth": 0.131,
+        "neckY": 0.324,
+        "bodyCenterX": 0.514,
+        "bodyCenterY": 0.489
+      }
+    },
+    "ceiling_swing_winter": {
+      "id": "ceiling_swing_winter",
+      "name": "Winter Ceiling Swing",
+      "nameZh": "冬装荡秋千",
+      "description": "Swinging joyfully from the top of the monitor in the Nebula Fur Winter cloak",
+      "src": "./characters/ai-gemini/poses/ceiling_swing_winter.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 82,
+        "y": 0,
+        "w": 705,
+        "h": 1100
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.0,
+        "scale": 0.86
+      },
+      "attachEdge": "top",
+      "motionPreset": "ceiling_swing",
+      "faceAnchor": {
+        "eyeCenterX": 0.533,
+        "eyeCenterY": 0.257,
+        "headTopY": 0.172,
+        "faceWidth": 0.139,
+        "neckY": 0.326,
+        "bodyCenterX": 0.517,
+        "bodyCenterY": 0.488
+      }
+    },
+    "goofy_tease_barefoot": {
+      "id": "goofy_tease_barefoot",
+      "name": "Barefoot Goofy Tease",
+      "nameZh": "星纱赤足搞怪",
+      "description": "Cheeky wink and tongue-out tease pose in the Starlight Barefoot sundress",
+      "src": "./characters/ai-gemini/poses/goofy_tease_barefoot.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 88,
+        "y": 39,
+        "w": 703,
+        "h": 1072
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9644
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.9,
+        "scale": 0.9
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "goofy_tease",
+      "faceAnchor": {
+        "eyeCenterX": 0.527,
+        "eyeCenterY": 0.19,
+        "headTopY": 0.096,
+        "faceWidth": 0.15,
+        "neckY": 0.265,
+        "bodyCenterX": 0.509,
+        "bodyCenterY": 0.429
+      }
+    },
+    "goofy_tease_cozy_knit": {
+      "id": "goofy_tease_cozy_knit",
+      "name": "Cozy Knit Goofy Tease",
+      "nameZh": "针织赤足搞怪",
+      "description": "Cheeky wink and tongue-out tease pose in the Cozy Knit barefoot sweater",
+      "src": "./characters/ai-gemini/poses/goofy_tease_cozy_knit.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 88,
+        "y": 39,
+        "w": 703,
+        "h": 1077
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9688
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.9,
+        "scale": 0.9
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "goofy_tease",
+      "faceAnchor": {
+        "eyeCenterX": 0.528,
+        "eyeCenterY": 0.191,
+        "headTopY": 0.097,
+        "faceWidth": 0.15,
+        "neckY": 0.266,
+        "bodyCenterX": 0.509,
+        "bodyCenterY": 0.429
+      }
+    },
+    "goofy_tease_hoodie": {
+      "id": "goofy_tease_hoodie",
+      "name": "Hoodie Goofy Tease",
+      "nameZh": "卫衣搞怪鬼脸",
+      "description": "Cheeky wink and tongue-out tease pose in the Starlight Geek Hoodie",
+      "src": "./characters/ai-gemini/poses/goofy_tease_hoodie.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 88,
+        "y": 39,
+        "w": 702,
+        "h": 1087
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9774
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.9,
+        "scale": 0.9
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "goofy_tease",
+      "faceAnchor": {
+        "eyeCenterX": 0.528,
+        "eyeCenterY": 0.19,
+        "headTopY": 0.096,
+        "faceWidth": 0.15,
+        "neckY": 0.265,
+        "bodyCenterX": 0.509,
+        "bodyCenterY": 0.429
+      }
+    },
+    "goofy_tease_pajamas": {
+      "id": "goofy_tease_pajamas",
+      "name": "Pajamas Goofy Tease",
+      "nameZh": "睡衣搞怪鬼脸",
+      "description": "Cheeky wink and tongue-out tease pose in the Astral Cat Pajamas",
+      "src": "./characters/ai-gemini/poses/goofy_tease_pajamas.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 88,
+        "y": 39,
+        "w": 702,
+        "h": 1074
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9661
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.9,
+        "scale": 0.9
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "goofy_tease",
+      "faceAnchor": {
+        "eyeCenterX": 0.527,
+        "eyeCenterY": 0.19,
+        "headTopY": 0.096,
+        "faceWidth": 0.15,
+        "neckY": 0.265,
+        "bodyCenterX": 0.509,
+        "bodyCenterY": 0.429
+      }
+    },
+    "goofy_tease_sailor": {
+      "id": "goofy_tease_sailor",
+      "name": "Sailor Goofy Tease",
+      "nameZh": "水手服搞怪鬼脸",
+      "description": "Cheeky wink and tongue-out tease pose in the Prism Star Sailor uniform",
+      "src": "./characters/ai-gemini/poses/goofy_tease_sailor.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 88,
+        "y": 39,
+        "w": 703,
+        "h": 1079
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9705
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.9,
+        "scale": 0.9
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "goofy_tease",
+      "faceAnchor": {
+        "eyeCenterX": 0.528,
+        "eyeCenterY": 0.19,
+        "headTopY": 0.096,
+        "faceWidth": 0.15,
+        "neckY": 0.265,
+        "bodyCenterX": 0.509,
+        "bodyCenterY": 0.429
+      }
+    },
+    "goofy_tease_maid": {
+      "id": "goofy_tease_maid",
+      "name": "Maid Goofy Tease",
+      "nameZh": "女仆搞怪鬼脸",
+      "description": "Cheeky wink and tongue-out tease pose in the Celestial Tea Maid outfit",
+      "src": "./characters/ai-gemini/poses/goofy_tease_maid.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 88,
+        "y": 45,
+        "w": 703,
+        "h": 1071
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9688
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.9,
+        "scale": 0.9
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "goofy_tease",
+      "faceAnchor": {
+        "eyeCenterX": 0.503,
+        "eyeCenterY": 0.187,
+        "headTopY": 0.093,
+        "faceWidth": 0.15,
+        "neckY": 0.262,
+        "bodyCenterX": 0.495,
+        "bodyCenterY": 0.426
+      }
+    },
+    "goofy_tease_winter": {
+      "id": "goofy_tease_winter",
+      "name": "Winter Goofy Tease",
+      "nameZh": "冬装搞怪鬼脸",
+      "description": "Cheeky wink and tongue-out tease pose in the Nebula Fur Winter cloak",
+      "src": "./characters/ai-gemini/poses/goofy_tease_winter.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 88,
+        "y": 39,
+        "w": 703,
+        "h": 1079
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9705
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.9,
+        "scale": 0.9
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "goofy_tease",
+      "faceAnchor": {
+        "eyeCenterX": 0.528,
+        "eyeCenterY": 0.191,
+        "headTopY": 0.097,
+        "faceWidth": 0.15,
+        "neckY": 0.266,
+        "bodyCenterX": 0.509,
+        "bodyCenterY": 0.429
+      }
+    },
+    "fly_dash_barefoot": {
+      "id": "fly_dash_barefoot",
+      "name": "Barefoot Fly Dash",
+      "nameZh": "星纱赤足疾飞",
+      "description": "Graceful mid-air starlight gliding flight in the Starlight Barefoot sundress",
+      "src": "./characters/ai-gemini/poses/fly_dash_barefoot.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 23,
+        "y": 146,
+        "w": 818,
+        "h": 858
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "scale": 0.9
+      },
+      "attachEdge": "none",
+      "motionPreset": "fly_dash",
+      "faceAnchor": {
+        "eyeCenterX": 0.638,
+        "eyeCenterY": 0.26,
+        "headTopY": 0.168,
+        "faceWidth": 0.119,
+        "neckY": 0.326,
+        "bodyCenterX": 0.554,
+        "bodyCenterY": 0.434
+      }
+    },
+    "fly_dash_cozy_knit": {
+      "id": "fly_dash_cozy_knit",
+      "name": "Cozy Knit Fly Dash",
+      "nameZh": "针织赤足疾飞",
+      "description": "Graceful mid-air starlight gliding flight in the Cozy Knit barefoot sweater",
+      "src": "./characters/ai-gemini/poses/fly_dash_cozy_knit.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 37,
+        "y": 147,
+        "w": 797,
+        "h": 872
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "scale": 0.9
+      },
+      "attachEdge": "none",
+      "motionPreset": "fly_dash",
+      "faceAnchor": {
+        "eyeCenterX": 0.641,
+        "eyeCenterY": 0.266,
+        "headTopY": 0.173,
+        "faceWidth": 0.119,
+        "neckY": 0.332,
+        "bodyCenterX": 0.555,
+        "bodyCenterY": 0.438
+      }
+    },
+    "fly_dash_hoodie": {
+      "id": "fly_dash_hoodie",
+      "name": "Hoodie Fly Dash",
+      "nameZh": "卫衣星光疾飞",
+      "description": "Graceful mid-air starlight gliding flight in the Starlight Geek Hoodie",
+      "src": "./characters/ai-gemini/poses/fly_dash_hoodie.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 32,
+        "y": 102,
+        "w": 800,
+        "h": 948
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "scale": 0.9
+      },
+      "attachEdge": "none",
+      "motionPreset": "fly_dash",
+      "faceAnchor": {
+        "eyeCenterX": 0.624,
+        "eyeCenterY": 0.234,
+        "headTopY": 0.134,
+        "faceWidth": 0.129,
+        "neckY": 0.306,
+        "bodyCenterX": 0.546,
+        "bodyCenterY": 0.417
+      }
+    },
+    "fly_dash_pajamas": {
+      "id": "fly_dash_pajamas",
+      "name": "Pajamas Fly Dash",
+      "nameZh": "睡衣星光疾飞",
+      "description": "Graceful mid-air starlight gliding flight in the Astral Cat Pajamas",
+      "src": "./characters/ai-gemini/poses/fly_dash_pajamas.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 32,
+        "y": 138,
+        "w": 801,
+        "h": 872
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "scale": 0.9
+      },
+      "attachEdge": "none",
+      "motionPreset": "fly_dash",
+      "faceAnchor": {
+        "eyeCenterX": 0.637,
+        "eyeCenterY": 0.255,
+        "headTopY": 0.163,
+        "faceWidth": 0.119,
+        "neckY": 0.321,
+        "bodyCenterX": 0.553,
+        "bodyCenterY": 0.431
+      }
+    },
+    "fly_dash_sailor": {
+      "id": "fly_dash_sailor",
+      "name": "Sailor Fly Dash",
+      "nameZh": "水手服疾飞",
+      "description": "Graceful mid-air starlight gliding flight in the Prism Star Sailor uniform",
+      "src": "./characters/ai-gemini/poses/fly_dash_sailor.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 19,
+        "y": 103,
+        "w": 818,
+        "h": 971
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "scale": 0.9
+      },
+      "attachEdge": "none",
+      "motionPreset": "fly_dash",
+      "faceAnchor": {
+        "eyeCenterX": 0.624,
+        "eyeCenterY": 0.237,
+        "headTopY": 0.135,
+        "faceWidth": 0.131,
+        "neckY": 0.31,
+        "bodyCenterX": 0.546,
+        "bodyCenterY": 0.419
+      }
+    },
+    "fly_dash_maid": {
+      "id": "fly_dash_maid",
+      "name": "Maid Fly Dash",
+      "nameZh": "女仆星光疾飞",
+      "description": "Graceful mid-air starlight gliding flight in the Celestial Tea Maid outfit",
+      "src": "./characters/ai-gemini/poses/fly_dash_maid.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 35,
+        "y": 98,
+        "w": 806,
+        "h": 984
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "scale": 0.9
+      },
+      "attachEdge": "none",
+      "motionPreset": "fly_dash",
+      "faceAnchor": {
+        "eyeCenterX": 0.642,
+        "eyeCenterY": 0.231,
+        "headTopY": 0.131,
+        "faceWidth": 0.129,
+        "neckY": 0.302,
+        "bodyCenterX": 0.556,
+        "bodyCenterY": 0.415
+      }
+    },
+    "fly_dash_winter": {
+      "id": "fly_dash_winter",
+      "name": "Winter Fly Dash",
+      "nameZh": "冬装星光疾飞",
+      "description": "Graceful mid-air starlight gliding flight in the Nebula Fur Winter cloak",
+      "src": "./characters/ai-gemini/poses/fly_dash_winter.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 30,
+        "y": 140,
+        "w": 802,
+        "h": 864
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "scale": 0.9
+      },
+      "attachEdge": "none",
+      "motionPreset": "fly_dash",
+      "faceAnchor": {
+        "eyeCenterX": 0.633,
+        "eyeCenterY": 0.254,
+        "headTopY": 0.17,
+        "faceWidth": 0.108,
+        "neckY": 0.314,
+        "bodyCenterX": 0.551,
+        "bodyCenterY": 0.43
+      }
+    },
+    "grab_dangle_barefoot": {
+      "id": "grab_dangle_barefoot",
+      "name": "Barefoot Grab Dangle",
+      "nameZh": "星纱赤足拎起",
+      "description": "Gently lifted in mid-air in the Starlight Barefoot sundress",
+      "src": "./characters/ai-gemini/poses/grab_dangle_barefoot.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 198,
+        "y": 46,
+        "w": 457,
+        "h": 1050
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.23
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.22,
+        "scale": 0.9
+      },
+      "attachEdge": "top",
+      "motionPreset": "grab_dangle",
+      "faceAnchor": {
+        "eyeCenterX": 0.498,
+        "eyeCenterY": 0.178,
+        "headTopY": 0.088,
+        "faceWidth": 0.145,
+        "neckY": 0.252,
+        "bodyCenterX": 0.498,
+        "bodyCenterY": 0.415
+      }
+    },
+    "grab_dangle_cozy_knit": {
+      "id": "grab_dangle_cozy_knit",
+      "name": "Cozy Knit Grab Dangle",
+      "nameZh": "针织赤足拎起",
+      "description": "Gently lifted in mid-air in the Cozy Knit barefoot sweater",
+      "src": "./characters/ai-gemini/poses/grab_dangle_cozy_knit.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 198,
+        "y": 46,
+        "w": 457,
+        "h": 1070
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.23
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.22,
+        "scale": 0.9
+      },
+      "attachEdge": "top",
+      "motionPreset": "grab_dangle",
+      "faceAnchor": {
+        "eyeCenterX": 0.488,
+        "eyeCenterY": 0.181,
+        "headTopY": 0.087,
+        "faceWidth": 0.151,
+        "neckY": 0.258,
+        "bodyCenterX": 0.493,
+        "bodyCenterY": 0.417
+      }
+    },
+    "grab_dangle_hoodie": {
+      "id": "grab_dangle_hoodie",
+      "name": "Hoodie Grab Dangle",
+      "nameZh": "卫衣拎起晃悠",
+      "description": "Gently lifted in mid-air in the Starlight Geek Hoodie",
+      "src": "./characters/ai-gemini/poses/grab_dangle_hoodie.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 198,
+        "y": 46,
+        "w": 457,
+        "h": 1066
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.23
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.22,
+        "scale": 0.9
+      },
+      "attachEdge": "top",
+      "motionPreset": "grab_dangle",
+      "faceAnchor": {
+        "eyeCenterX": 0.49,
+        "eyeCenterY": 0.181,
+        "headTopY": 0.091,
+        "faceWidth": 0.144,
+        "neckY": 0.254,
+        "bodyCenterX": 0.494,
+        "bodyCenterY": 0.417
+      }
+    },
+    "grab_dangle_pajamas": {
+      "id": "grab_dangle_pajamas",
+      "name": "Pajamas Grab Dangle",
+      "nameZh": "睡衣拎起晃悠",
+      "description": "Gently lifted in mid-air in the Astral Cat Pajamas",
+      "src": "./characters/ai-gemini/poses/grab_dangle_pajamas.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 199,
+        "y": 46,
+        "w": 456,
+        "h": 1055
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.23
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.22,
+        "scale": 0.9
+      },
+      "attachEdge": "top",
+      "motionPreset": "grab_dangle",
+      "faceAnchor": {
+        "eyeCenterX": 0.491,
+        "eyeCenterY": 0.18,
+        "headTopY": 0.092,
+        "faceWidth": 0.141,
+        "neckY": 0.252,
+        "bodyCenterX": 0.494,
+        "bodyCenterY": 0.416
+      }
+    },
+    "grab_dangle_sailor": {
+      "id": "grab_dangle_sailor",
+      "name": "Sailor Grab Dangle",
+      "nameZh": "水手服拎起晃悠",
+      "description": "Gently lifted in mid-air in the Prism Star Sailor uniform",
+      "src": "./characters/ai-gemini/poses/grab_dangle_sailor.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 199,
+        "y": 46,
+        "w": 456,
+        "h": 1050
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.23
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.22,
+        "scale": 0.9
+      },
+      "attachEdge": "top",
+      "motionPreset": "grab_dangle",
+      "faceAnchor": {
+        "eyeCenterX": 0.498,
+        "eyeCenterY": 0.178,
+        "headTopY": 0.088,
+        "faceWidth": 0.145,
+        "neckY": 0.252,
+        "bodyCenterX": 0.498,
+        "bodyCenterY": 0.415
+      }
+    },
+    "grab_dangle_maid": {
+      "id": "grab_dangle_maid",
+      "name": "Maid Grab Dangle",
+      "nameZh": "女仆拎起晃悠",
+      "description": "Gently lifted in mid-air in the Celestial Tea Maid outfit",
+      "src": "./characters/ai-gemini/poses/grab_dangle_maid.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 198,
+        "y": 46,
+        "w": 457,
+        "h": 1058
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.23
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.22,
+        "scale": 0.9
+      },
+      "attachEdge": "top",
+      "motionPreset": "grab_dangle",
+      "faceAnchor": {
+        "eyeCenterX": 0.486,
+        "eyeCenterY": 0.181,
+        "headTopY": 0.083,
+        "faceWidth": 0.158,
+        "neckY": 0.261,
+        "bodyCenterX": 0.492,
+        "bodyCenterY": 0.417
+      }
+    },
+    "grab_dangle_winter": {
+      "id": "grab_dangle_winter",
+      "name": "Winter Grab Dangle",
+      "nameZh": "冬装拎起晃悠",
+      "description": "Gently lifted in mid-air in the Nebula Fur Winter cloak",
+      "src": "./characters/ai-gemini/poses/grab_dangle_winter.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 184,
+        "y": 40,
+        "w": 495,
+        "h": 1073
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.23
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.22,
+        "scale": 0.9
+      },
+      "attachEdge": "top",
+      "motionPreset": "grab_dangle",
+      "faceAnchor": {
+        "eyeCenterX": 0.5,
+        "eyeCenterY": 0.171,
+        "headTopY": 0.081,
+        "faceWidth": 0.146,
+        "neckY": 0.246,
+        "bodyCenterX": 0.499,
+        "bodyCenterY": 0.411
+      }
+    },
+    "stretch_cat_barefoot": {
+      "id": "stretch_cat_barefoot",
+      "name": "Barefoot Cat Stretch",
+      "nameZh": "星纱赤足伸懒腰",
+      "description": "Stretching both arms high overhead in the Starlight Barefoot sundress",
+      "src": "./characters/ai-gemini/poses/stretch_cat_barefoot.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 204,
+        "y": 52,
+        "w": 557,
+        "h": 1059
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9644
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.9,
+        "scale": 0.9
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "stretch_cat",
+      "faceAnchor": {
+        "eyeCenterX": 0.499,
+        "eyeCenterY": 0.225,
+        "headTopY": 0.138,
+        "faceWidth": 0.14,
+        "neckY": 0.298,
+        "bodyCenterX": 0.498,
+        "bodyCenterY": 0.447
+      }
+    },
+    "stretch_cat_cozy_knit": {
+      "id": "stretch_cat_cozy_knit",
+      "name": "Cozy Knit Cat Stretch",
+      "nameZh": "针织赤足伸懒腰",
+      "description": "Stretching both arms high overhead in the Cozy Knit barefoot sweater",
+      "src": "./characters/ai-gemini/poses/stretch_cat_cozy_knit.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 204,
+        "y": 52,
+        "w": 557,
+        "h": 1064
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9688
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.9,
+        "scale": 0.9
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "stretch_cat",
+      "faceAnchor": {
+        "eyeCenterX": 0.502,
+        "eyeCenterY": 0.237,
+        "headTopY": 0.15,
+        "faceWidth": 0.14,
+        "neckY": 0.31,
+        "bodyCenterX": 0.499,
+        "bodyCenterY": 0.454
+      }
+    },
+    "stretch_cat_hoodie": {
+      "id": "stretch_cat_hoodie",
+      "name": "Hoodie Cat Stretch",
+      "nameZh": "卫衣伸懒腰",
+      "description": "Stretching both arms high overhead in the Starlight Geek Hoodie",
+      "src": "./characters/ai-gemini/poses/stretch_cat_hoodie.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 204,
+        "y": 52,
+        "w": 557,
+        "h": 1074
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9774
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.9,
+        "scale": 0.9
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "stretch_cat",
+      "faceAnchor": {
+        "eyeCenterX": 0.501,
+        "eyeCenterY": 0.211,
+        "headTopY": 0.124,
+        "faceWidth": 0.14,
+        "neckY": 0.284,
+        "bodyCenterX": 0.499,
+        "bodyCenterY": 0.437
+      }
+    },
+    "stretch_cat_pajamas": {
+      "id": "stretch_cat_pajamas",
+      "name": "Pajamas Cat Stretch",
+      "nameZh": "睡衣伸懒腰",
+      "description": "Stretching both arms high overhead in the Astral Cat Pajamas",
+      "src": "./characters/ai-gemini/poses/stretch_cat_pajamas.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 204,
+        "y": 52,
+        "w": 557,
+        "h": 1061
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9661
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.9,
+        "scale": 0.9
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "stretch_cat",
+      "faceAnchor": {
+        "eyeCenterX": 0.502,
+        "eyeCenterY": 0.214,
+        "headTopY": 0.127,
+        "faceWidth": 0.14,
+        "neckY": 0.287,
+        "bodyCenterX": 0.499,
+        "bodyCenterY": 0.439
+      }
+    },
+    "stretch_cat_sailor": {
+      "id": "stretch_cat_sailor",
+      "name": "Sailor Cat Stretch",
+      "nameZh": "水手服伸懒腰",
+      "description": "Stretching both arms high overhead in the Prism Star Sailor uniform",
+      "src": "./characters/ai-gemini/poses/stretch_cat_sailor.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 204,
+        "y": 52,
+        "w": 557,
+        "h": 1066
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9705
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.9,
+        "scale": 0.9
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "stretch_cat",
+      "faceAnchor": {
+        "eyeCenterX": 0.505,
+        "eyeCenterY": 0.213,
+        "headTopY": 0.126,
+        "faceWidth": 0.14,
+        "neckY": 0.286,
+        "bodyCenterX": 0.501,
+        "bodyCenterY": 0.439
+      }
+    },
+    "stretch_cat_maid": {
+      "id": "stretch_cat_maid",
+      "name": "Maid Cat Stretch",
+      "nameZh": "女仆伸懒腰",
+      "description": "Stretching both arms high overhead in the Celestial Tea Maid outfit",
+      "src": "./characters/ai-gemini/poses/stretch_cat_maid.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 204,
+        "y": 52,
+        "w": 557,
+        "h": 1064
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9688
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.9,
+        "scale": 0.9
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "stretch_cat",
+      "faceAnchor": {
+        "eyeCenterX": 0.497,
+        "eyeCenterY": 0.2,
+        "headTopY": 0.113,
+        "faceWidth": 0.14,
+        "neckY": 0.273,
+        "bodyCenterX": 0.496,
+        "bodyCenterY": 0.43
+      }
+    },
+    "stretch_cat_winter": {
+      "id": "stretch_cat_winter",
+      "name": "Winter Cat Stretch",
+      "nameZh": "冬装伸懒腰",
+      "description": "Stretching both arms high overhead in the Nebula Fur Winter cloak",
+      "src": "./characters/ai-gemini/poses/stretch_cat_winter.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 204,
+        "y": 52,
+        "w": 557,
+        "h": 1065
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9696
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.9,
+        "scale": 0.9
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "stretch_cat",
+      "faceAnchor": {
+        "eyeCenterX": 0.506,
+        "eyeCenterY": 0.224,
+        "headTopY": 0.137,
+        "faceWidth": 0.14,
+        "neckY": 0.297,
+        "bodyCenterX": 0.501,
+        "bodyCenterY": 0.446
+      }
+    }
+  }
+}

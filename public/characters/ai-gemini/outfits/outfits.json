@@ -1,0 +1,671 @@
+{
+  "version": 2,
+  "characterId": "ai-gemini",
+  "outfits": {
+    "starlight_hoodie": {
+      "id": "starlight_hoodie",
+      "name": "Starlight Geek Hoodie",
+      "nameZh": "星夜极客·猫耳卫衣",
+      "description": "慵懒酷飒的深空靛蓝拼接珍珠白星芒连帽卫衣、百褶短裙、条纹过膝袜与幻彩厚底鞋，写代码与深度专注时的专属战袍。",
+      "src": "./characters/ai-gemini/outfits/starlight_hoodie.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 118,
+        "y": 44,
+        "w": 634,
+        "h": 1082
+      },
+      "anchor": {
+        "x": 0.5081,
+        "y": 0.9774
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.905,
+        "scale": 0.892
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "standing_outfit",
+      "faceAnchor": {
+        "eyeCenterX": 0.503,
+        "eyeCenterY": 0.176,
+        "headTopY": 0.088,
+        "faceWidth": 0.145,
+        "neckY": 0.252,
+        "bodyCenterX": 0.5,
+        "bodyCenterY": 0.415
+      }
+    },
+    "astral_pajamas": {
+      "id": "astral_pajamas",
+      "name": "Astral Cat Pajamas",
+      "nameZh": "星云软绵·猫爪睡衣",
+      "description": "柔软珍珠紫白星月印花睡衣衬衫、荷叶边短裤、软绵针织袜与紫色猫脸毛绒拖鞋，深夜陪聊与小憩最安心治愈。",
+      "src": "./characters/ai-gemini/outfits/astral_pajamas.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 115,
+        "y": 47,
+        "w": 636,
+        "h": 1066
+      },
+      "anchor": {
+        "x": 0.5089,
+        "y": 0.9661
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.905,
+        "scale": 0.906
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "standing_outfit",
+      "faceAnchor": {
+        "eyeCenterX": 0.502,
+        "eyeCenterY": 0.174,
+        "headTopY": 0.088,
+        "faceWidth": 0.145,
+        "neckY": 0.25,
+        "bodyCenterX": 0.5,
+        "bodyCenterY": 0.415
+      }
+    },
+    "prism_sailor": {
+      "id": "prism_sailor",
+      "name": "Prism Star Sailor",
+      "nameZh": "双子星院·水手制服",
+      "description": "清爽挺括的藏青白双子星学院日系水手制服、幻彩星芒蝴蝶结、香槟金星纹百褶裙与星扣乐福鞋，查资料与学习冲刺满分气场。",
+      "src": "./characters/ai-gemini/outfits/prism_sailor.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 121,
+        "y": 43,
+        "w": 634,
+        "h": 1076
+      },
+      "anchor": {
+        "x": 0.5085,
+        "y": 0.9714
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.905,
+        "scale": 0.897
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "standing_outfit",
+      "faceAnchor": {
+        "eyeCenterX": 0.51,
+        "eyeCenterY": 0.176,
+        "headTopY": 0.088,
+        "faceWidth": 0.145,
+        "neckY": 0.252,
+        "bodyCenterX": 0.505,
+        "bodyCenterY": 0.415
+      }
+    },
+    "celestial_maid": {
+      "id": "celestial_maid",
+      "name": "Celestial Tea Maid",
+      "nameZh": "星尘茶会·星空女仆",
+      "description": "精致蕾丝发带、深空星尘泡泡袖女仆裙、荷叶纯白花边围裙、薰衣草蝴蝶结蕾丝过膝袜与蝴蝶结玛丽珍鞋，投喂小鱼干与甜蜜撒娇限定。",
+      "src": "./characters/ai-gemini/outfits/celestial_maid.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 111,
+        "y": 45,
+        "w": 641,
+        "h": 1072
+      },
+      "anchor": {
+        "x": 0.5081,
+        "y": 0.9696
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.905,
+        "scale": 0.901
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "standing_outfit",
+      "faceAnchor": {
+        "eyeCenterX": 0.502,
+        "eyeCenterY": 0.179,
+        "headTopY": 0.088,
+        "faceWidth": 0.145,
+        "neckY": 0.254,
+        "bodyCenterX": 0.5,
+        "bodyCenterY": 0.415
+      }
+    },
+    "nebula_winter": {
+      "id": "nebula_winter",
+      "name": "Nebula Fur Winter",
+      "nameZh": "极光星绒·毛领斗篷",
+      "description": "软乎乎的雪白毛绒滚边星空斗篷大衣、奶白针织毛球围巾、幻紫星辰冬裙与毛边系带短靴，傍晚听歌与低电量贴心保暖专属。",
+      "src": "./characters/ai-gemini/outfits/nebula_winter.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 184,
+        "y": 40,
+        "w": 496,
+        "h": 1078
+      },
+      "anchor": {
+        "x": 0.5016,
+        "y": 0.9705
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.905,
+        "scale": 0.896
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "standing_outfit",
+      "faceAnchor": {
+        "eyeCenterX": 0.501,
+        "eyeCenterY": 0.171,
+        "headTopY": 0.084,
+        "faceWidth": 0.145,
+        "neckY": 0.248,
+        "bodyCenterX": 0.5,
+        "bodyCenterY": 0.41
+      }
+    },
+    "starlight_barefoot": {
+      "id": "starlight_barefoot",
+      "name": "Starlight Barefoot Sundress",
+      "nameZh": "星海赤足·轻纱连衣裙",
+      "description": "轻盈通透的珍珠星尘轻纱吊带裙、幻彩蝴蝶结丝带与精致四芒星银脚链，脱下鞋子光脚踩在星海微风里的梦幻居家态。",
+      "src": "./characters/ai-gemini/outfits/starlight_barefoot.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 112,
+        "y": 48,
+        "w": 639,
+        "h": 1064
+      },
+      "anchor": {
+        "x": 0.5089,
+        "y": 0.9653
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.905,
+        "scale": 0.907
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "standing_outfit",
+      "faceAnchor": {
+        "eyeCenterX": 0.505,
+        "eyeCenterY": 0.173,
+        "headTopY": 0.088,
+        "faceWidth": 0.145,
+        "neckY": 0.25,
+        "bodyCenterX": 0.502,
+        "bodyCenterY": 0.415
+      }
+    },
+    "cozy_knit_barefoot": {
+      "id": "cozy_knit_barefoot",
+      "name": "Cozy Knit Barefoot",
+      "nameZh": "软萌赤足·星云针织毛衣",
+      "description": "软乎乎的奶白星芒绞花露肩毛衣、深空荷叶短裤与薰衣草蝴蝶结赤足脚踝饰，窝在桌边安静陪你的慵懒治愈日常。",
+      "src": "./characters/ai-gemini/outfits/cozy_knit_barefoot.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 136,
+        "y": 47,
+        "w": 601,
+        "h": 1070
+      },
+      "anchor": {
+        "x": 0.5073,
+        "y": 0.9696
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.905,
+        "scale": 0.902
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "standing_outfit",
+      "faceAnchor": {
+        "eyeCenterX": 0.502,
+        "eyeCenterY": 0.178,
+        "headTopY": 0.088,
+        "faceWidth": 0.145,
+        "neckY": 0.252,
+        "bodyCenterX": 0.5,
+        "bodyCenterY": 0.415
+      }
+    },
+    "starlight_idol_socks": {
+      "id": "starlight_idol_socks",
+      "name": "Starlight Idol (Socks Only)",
+      "nameZh": "星穹歌姬·只穿堆堆袜",
+      "description": "脱下厚底小皮鞋，只穿着柔软白堆堆袜的星穹歌姬姿态。",
+      "src": "./characters/ai-gemini/outfits/starlight_idol_socks.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 114,
+        "y": 47,
+        "w": 636,
+        "h": 1053
+      },
+      "anchor": {
+        "x": 0.505,
+        "y": 0.9549
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.905,
+        "scale": 0.9
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "standing_outfit",
+      "faceAnchor": {
+        "eyeCenterX": 0.503,
+        "eyeCenterY": 0.172,
+        "headTopY": 0.084,
+        "faceWidth": 0.145,
+        "neckY": 0.248,
+        "bodyCenterX": 0.5,
+        "bodyCenterY": 0.415
+      }
+    },
+    "starlight_idol_barefoot": {
+      "id": "starlight_idol_barefoot",
+      "name": "Starlight Idol (Barefoot)",
+      "nameZh": "星穹歌姬·赤足",
+      "description": "脱下鞋子与堆堆袜，光着白嫩小脚丫的星穹歌姬姿态。",
+      "src": "./characters/ai-gemini/outfits/starlight_idol_barefoot.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 108,
+        "y": 52,
+        "w": 652,
+        "h": 1047
+      },
+      "anchor": {
+        "x": 0.505,
+        "y": 0.954
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.905,
+        "scale": 0.9
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "standing_outfit",
+      "faceAnchor": {
+        "eyeCenterX": 0.51,
+        "eyeCenterY": 0.177,
+        "headTopY": 0.089,
+        "faceWidth": 0.145,
+        "neckY": 0.253,
+        "bodyCenterX": 0.5,
+        "bodyCenterY": 0.415
+      }
+    },
+    "starlight_hoodie_socks": {
+      "id": "starlight_hoodie_socks",
+      "name": "Starlight Hoodie (Socks Only)",
+      "nameZh": "星夜卫衣·只穿条纹袜",
+      "description": "脱下厚底运动鞋，穿着条纹过膝袜的星夜极客卫衣姿态。",
+      "src": "./characters/ai-gemini/outfits/starlight_hoodie_socks.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 118,
+        "y": 45,
+        "w": 634,
+        "h": 1063
+      },
+      "anchor": {
+        "x": 0.5081,
+        "y": 0.9618
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.905,
+        "scale": 0.892
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "standing_outfit",
+      "faceAnchor": {
+        "eyeCenterX": 0.506,
+        "eyeCenterY": 0.176,
+        "headTopY": 0.088,
+        "faceWidth": 0.145,
+        "neckY": 0.252,
+        "bodyCenterX": 0.5,
+        "bodyCenterY": 0.415
+      }
+    },
+    "starlight_hoodie_barefoot": {
+      "id": "starlight_hoodie_barefoot",
+      "name": "Starlight Hoodie (Barefoot)",
+      "nameZh": "星夜卫衣·赤足",
+      "description": "脱下运动鞋与条纹过膝袜，光脚踩在桌面上的星夜卫衣姿态。",
+      "src": "./characters/ai-gemini/outfits/starlight_hoodie_barefoot.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 118,
+        "y": 45,
+        "w": 634,
+        "h": 1061
+      },
+      "anchor": {
+        "x": 0.5081,
+        "y": 0.9601
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.905,
+        "scale": 0.892
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "standing_outfit",
+      "faceAnchor": {
+        "eyeCenterX": 0.501,
+        "eyeCenterY": 0.175,
+        "headTopY": 0.087,
+        "faceWidth": 0.145,
+        "neckY": 0.251,
+        "bodyCenterX": 0.5,
+        "bodyCenterY": 0.415
+      }
+    },
+    "astral_pajamas_socks": {
+      "id": "astral_pajamas_socks",
+      "name": "Astral Pajamas (Socks Only)",
+      "nameZh": "星云睡衣·只穿软袜",
+      "description": "勾掉紫色猫猫拖鞋，只穿着软绵针织袜的星云睡衣姿态。",
+      "src": "./characters/ai-gemini/outfits/astral_pajamas_socks.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 116,
+        "y": 48,
+        "w": 634,
+        "h": 1055
+      },
+      "anchor": {
+        "x": 0.5089,
+        "y": 0.9575
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.905,
+        "scale": 0.906
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "standing_outfit",
+      "faceAnchor": {
+        "eyeCenterX": 0.505,
+        "eyeCenterY": 0.17,
+        "headTopY": 0.082,
+        "faceWidth": 0.145,
+        "neckY": 0.246,
+        "bodyCenterX": 0.5,
+        "bodyCenterY": 0.415
+      }
+    },
+    "astral_pajamas_barefoot": {
+      "id": "astral_pajamas_barefoot",
+      "name": "Astral Pajamas (Barefoot)",
+      "nameZh": "星云睡衣·赤足",
+      "description": "脱下拖鞋与针织袜，光着小脚丫的星云软绵睡衣姿态。",
+      "src": "./characters/ai-gemini/outfits/astral_pajamas_barefoot.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 116,
+        "y": 48,
+        "w": 634,
+        "h": 1056
+      },
+      "anchor": {
+        "x": 0.5089,
+        "y": 0.9583
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.905,
+        "scale": 0.906
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "standing_outfit",
+      "faceAnchor": {
+        "eyeCenterX": 0.505,
+        "eyeCenterY": 0.171,
+        "headTopY": 0.083,
+        "faceWidth": 0.145,
+        "neckY": 0.247,
+        "bodyCenterX": 0.5,
+        "bodyCenterY": 0.415
+      }
+    },
+    "prism_sailor_socks": {
+      "id": "prism_sailor_socks",
+      "name": "Prism Sailor (Socks Only)",
+      "nameZh": "水手制服·只穿学院袜",
+      "description": "脱下星扣乐福鞋，只穿着清爽白学院袜的水手制服姿态。",
+      "src": "./characters/ai-gemini/outfits/prism_sailor_socks.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 122,
+        "y": 44,
+        "w": 632,
+        "h": 1070
+      },
+      "anchor": {
+        "x": 0.5085,
+        "y": 0.967
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.905,
+        "scale": 0.897
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "standing_outfit",
+      "faceAnchor": {
+        "eyeCenterX": 0.507,
+        "eyeCenterY": 0.176,
+        "headTopY": 0.088,
+        "faceWidth": 0.145,
+        "neckY": 0.252,
+        "bodyCenterX": 0.505,
+        "bodyCenterY": 0.415
+      }
+    },
+    "prism_sailor_barefoot": {
+      "id": "prism_sailor_barefoot",
+      "name": "Prism Sailor (Barefoot)",
+      "nameZh": "水手制服·赤足",
+      "description": "脱下乐福鞋与学院袜，光脚丫的双子星院水手制服姿态。",
+      "src": "./characters/ai-gemini/outfits/prism_sailor_barefoot.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 122,
+        "y": 44,
+        "w": 632,
+        "h": 1069
+      },
+      "anchor": {
+        "x": 0.5085,
+        "y": 0.9661
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.905,
+        "scale": 0.897
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "standing_outfit",
+      "faceAnchor": {
+        "eyeCenterX": 0.507,
+        "eyeCenterY": 0.176,
+        "headTopY": 0.088,
+        "faceWidth": 0.145,
+        "neckY": 0.252,
+        "bodyCenterX": 0.505,
+        "bodyCenterY": 0.415
+      }
+    },
+    "celestial_maid_socks": {
+      "id": "celestial_maid_socks",
+      "name": "Celestial Maid (Socks Only)",
+      "nameZh": "星空女仆·只穿蕾丝袜",
+      "description": "脱下玛丽珍鞋，穿着蝴蝶结蕾丝过膝袜的星空女仆姿态。",
+      "src": "./characters/ai-gemini/outfits/celestial_maid_socks.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 111,
+        "y": 46,
+        "w": 641,
+        "h": 1060
+      },
+      "anchor": {
+        "x": 0.5081,
+        "y": 0.9601
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.905,
+        "scale": 0.901
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "standing_outfit",
+      "faceAnchor": {
+        "eyeCenterX": 0.502,
+        "eyeCenterY": 0.179,
+        "headTopY": 0.091,
+        "faceWidth": 0.145,
+        "neckY": 0.255,
+        "bodyCenterX": 0.5,
+        "bodyCenterY": 0.415
+      }
+    },
+    "celestial_maid_barefoot": {
+      "id": "celestial_maid_barefoot",
+      "name": "Celestial Maid (Barefoot)",
+      "nameZh": "星空女仆·赤足",
+      "description": "脱下玛丽珍鞋与蕾丝袜，光着小脚丫的星空女仆姿态。",
+      "src": "./characters/ai-gemini/outfits/celestial_maid_barefoot.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 111,
+        "y": 46,
+        "w": 641,
+        "h": 1062
+      },
+      "anchor": {
+        "x": 0.5081,
+        "y": 0.9618
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.905,
+        "scale": 0.901
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "standing_outfit",
+      "faceAnchor": {
+        "eyeCenterX": 0.502,
+        "eyeCenterY": 0.179,
+        "headTopY": 0.091,
+        "faceWidth": 0.145,
+        "neckY": 0.255,
+        "bodyCenterX": 0.5,
+        "bodyCenterY": 0.415
+      }
+    },
+    "nebula_winter_socks": {
+      "id": "nebula_winter_socks",
+      "name": "Nebula Winter (Socks Only)",
+      "nameZh": "冬日斗篷·只穿黑丝袜",
+      "description": "脱下毛绒短靴，只穿着暖软深色丝袜的极光星绒斗篷姿态。",
+      "src": "./characters/ai-gemini/outfits/nebula_winter_socks.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 184,
+        "y": 40,
+        "w": 495,
+        "h": 1062
+      },
+      "anchor": {
+        "x": 0.5016,
+        "y": 0.9566
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.905,
+        "scale": 0.896
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "standing_outfit",
+      "faceAnchor": {
+        "eyeCenterX": 0.501,
+        "eyeCenterY": 0.171,
+        "headTopY": 0.083,
+        "faceWidth": 0.145,
+        "neckY": 0.247,
+        "bodyCenterX": 0.5,
+        "bodyCenterY": 0.41
+      }
+    },
+    "nebula_winter_barefoot": {
+      "id": "nebula_winter_barefoot",
+      "name": "Nebula Winter (Barefoot)",
+      "nameZh": "冬日斗篷·赤足",
+      "description": "脱下毛绒短靴与长袜，光着小脚丫的极光星绒斗篷姿态。",
+      "src": "./characters/ai-gemini/outfits/nebula_winter_barefoot.png",
+      "width": 864,
+      "height": 1152,
+      "bbox": {
+        "x": 184,
+        "y": 41,
+        "w": 495,
+        "h": 1057
+      },
+      "anchor": {
+        "x": 0.5016,
+        "y": 0.9531
+      },
+      "viewport": {
+        "anchorX": 0.5,
+        "anchorY": 0.905,
+        "scale": 0.896
+      },
+      "attachEdge": "bottom",
+      "motionPreset": "standing_outfit",
+      "faceAnchor": {
+        "eyeCenterX": 0.5,
+        "eyeCenterY": 0.171,
+        "headTopY": 0.083,
+        "faceWidth": 0.145,
+        "neckY": 0.247,
+        "bodyCenterX": 0.5,
+        "bodyCenterY": 0.41
+      }
+    }
+  }
+}

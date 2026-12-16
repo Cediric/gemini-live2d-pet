@@ -1,0 +1,346 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   Gemini娘 · Starlit Indigo-Lavender Celestial Companion Design System
+   Deep Cosmic Midnight: #0d1020
+   Periwinkle Accent:    #8b95f6
+   Nebula Lavender:      #b794f6
+   Magenta Iris Glow:    #ec4899
+   Amber Gold Accent:    #f59e0b
+   ========================================================================== */
+
+:root {
+  color-scheme: dark;
+  --cosmic-void: #080a16;
+  --cosmic-midnight: #0d1020;
+  --cosmic-surface: rgba(15, 19, 38, 0.84);
+  --cosmic-surface-solid: #11162c;
+  --cosmic-elevated: rgba(22, 28, 56, 0.90);
+  --cosmic-border: rgba(165, 180, 252, 0.18);
+  --cosmic-border-strong: rgba(183, 148, 246, 0.38);
+
+  --star-periwinkle: #8b95f6;
+  --star-lavender: #b794f6;
+  --star-magenta: #ec4899;
+  --star-amber: #f59e0b;
+  --star-cyan: #38bdf8;
+
+  --text-primary: #eef2ff;
+  --text-secondary: #a5b4fc;
+  --text-muted: #7c89b5;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--cosmic-midnight);
+  color: var(--text-primary);
+  overscroll-behavior: none;
+  font-family:
+    "SF Pro Text",
+    "Inter",
+    "PingFang SC",
+    "Microsoft YaHei UI",
+    "Segoe UI",
+    system-ui,
+    -apple-system,
+    sans-serif;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: var(--cosmic-midnight);
+  color: var(--text-primary);
+}
+
+/* Transparent Electron Desktop Pet Window */
+html.pet-transparent-mode,
+body.pet-transparent-mode,
+html.pet-transparent-mode #root {
+  background: transparent !important;
+  background-color: transparent !important;
+  overflow: hidden !important;
+  user-select: none;
+}
+
+/* Frameless Electron Drag Regions */
+.app-drag {
+  -webkit-app-region: drag;
+}
+
+.app-no-drag {
+  -webkit-app-region: no-drag;
+}
+
+/* Allow text selection inside form fields & readable cards */
+input,
+textarea,
+pre,
+code,
+.selectable-text {
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+.font-mono-num {
+  font-family: "JetBrains Mono", "SF Mono", "Cascadia Code", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Starlight Frosted Glass Surfaces */
+.starlight-glass {
+  background: linear-gradient(
+    145deg,
+    rgba(18, 22, 46, 0.88) 0%,
+    rgba(13, 16, 32, 0.84) 100%
+  );
+  backdrop-filter: blur(20px) saturate(165%);
+  -webkit-backdrop-filter: blur(20px) saturate(165%);
+  border: 1px solid var(--cosmic-border);
+  box-shadow:
+    0 12px 36px -8px rgba(4, 6, 18, 0.72),
+    inset 0 1px 0 rgba(224, 231, 255, 0.12);
+}
+
+.starlight-bubble {
+  background: linear-gradient(
+    150deg,
+    rgba(17, 21, 44, 0.92) 0%,
+    rgba(12, 15, 31, 0.90) 65%,
+    rgba(24, 20, 48, 0.92) 100%
+  );
+  backdrop-filter: blur(22px) saturate(180%);
+  -webkit-backdrop-filter: blur(22px) saturate(180%);
+  border: 1px solid rgba(183, 148, 246, 0.30);
+  box-shadow:
+    0 14px 36px -6px rgba(5, 7, 20, 0.78),
+    0 0 24px -6px rgba(139, 149, 246, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+/* Luminous Pearl-Lavender Anime Manga Speech Balloon (razor-sharp on dark IDEs & bright Windows desktops!) */
+.manga-bubble {
+  background: linear-gradient(
+    155deg,
+    rgba(255, 253, 255, 0.97) 0%,
+    rgba(247, 243, 255, 0.96) 58%,
+    rgba(239, 233, 255, 0.95) 100%
+  );
+  border: 1.5px solid rgba(139, 149, 246, 0.78);
+  color: #1e1b4b;
+  box-shadow:
+    0 10px 26px rgba(79, 70, 229, 0.22),
+    0 2px 8px rgba(15, 23, 42, 0.14),
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.95),
+    inset 0 -2px 8px rgba(167, 139, 250, 0.14);
+}
+
+.manga-bubble-pill {
+  background: linear-gradient(
+    135deg,
+    rgba(238, 242, 255, 0.95) 0%,
+    rgba(245, 243, 255, 0.95) 100%
+  );
+  border: 1px solid rgba(139, 149, 246, 0.38);
+  color: #3730a3;
+}
+
+.manga-bubble-code {
+  background: rgba(241, 240, 255, 0.9);
+  border: 1px solid rgba(139, 149, 246, 0.35);
+  color: #1e1b4b;
+}
+
+.starlight-card {
+  background: linear-gradient(
+    160deg,
+    rgba(22, 27, 54, 0.72) 0%,
+    rgba(14, 18, 37, 0.76) 100%
+  );
+  border: 1px solid var(--cosmic-border);
+  box-shadow: inset 0 1px 0 rgba(224, 231, 255, 0.06);
+}
+
+/* Browser Preview Cosmic Desktop Backdrop */
+.cosmic-desktop-stage {
+  background-color: #090c1a;
+  background-image:
+    radial-gradient(ellipse 68% 58% at 48% 36%, rgba(139, 149, 246, 0.20) 0%, transparent 68%),
+    radial-gradient(ellipse 52% 48% at 72% 72%, rgba(236, 72, 153, 0.10) 0%, transparent 65%),
+    radial-gradient(ellipse 46% 40% at 22% 76%, rgba(183, 148, 246, 0.12) 0%, transparent 62%),
+    linear-gradient(180deg, #0b0e1e 0%, #090b18 100%);
+}
+
+.cosmic-grid-overlay {
+  background-image:
+    linear-gradient(to right, rgba(165, 180, 252, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(165, 180, 252, 0.045) 1px, transparent 1px);
+  background-size: 36px 36px;
+  mask-image: radial-gradient(ellipse 78% 76% at 50% 50%, black 20%, transparent 100%);
+}
+
+/* Iridescent Gemini Starlight Text / Accent Gradient */
+.gemini-gradient-text {
+  background: linear-gradient(115deg, #c7d2fe 0%, #a5b4fc 30%, #d8b4fe 62%, #f9a8d4 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.gemini-gradient-bar {
+  background: linear-gradient(90deg, #8b95f6 0%, #b794f6 48%, #ec4899 84%, #f59e0b 100%);
+}
+
+/* Tactile Range Slider */
+input[type="range"].starlight-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 20px;
+  background: transparent;
+  cursor: pointer;
+  margin: 0;
+}
+
+input[type="range"].starlight-slider:focus {
+  outline: none;
+}
+
+input[type="range"].starlight-slider::-webkit-slider-runnable-track {
+  height: 5px;
+  border-radius: 9999px;
+  background: rgba(165, 180, 252, 0.18);
+}
+
+input[type="range"].starlight-slider::-moz-range-track {
+  height: 5px;
+  border-radius: 9999px;
+  background: rgba(165, 180, 252, 0.18);
+}
+
+input[type="range"].starlight-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 15px;
+  height: 15px;
+  border-radius: 9999px;
+  background: linear-gradient(135deg, #a5b4fc, #c084fc);
+  border: 2px solid #0d1020;
+  box-shadow: 0 0 10px rgba(139, 149, 246, 0.55);
+  margin-top: -5px;
+  transition: transform 140ms ease, box-shadow 140ms ease;
+}
+
+input[type="range"].starlight-slider::-moz-range-thumb {
+  box-sizing: border-box;
+  width: 15px;
+  height: 15px;
+  border-radius: 9999px;
+  background: linear-gradient(135deg, #a5b4fc, #c084fc);
+  border: 2px solid #0d1020;
+  box-shadow: 0 0 10px rgba(139, 149, 246, 0.55);
+  transition: transform 140ms ease, box-shadow 140ms ease;
+}
+
+input[type="range"].starlight-slider:hover::-webkit-slider-thumb {
+  transform: scale(1.16);
+  box-shadow: 0 0 0 4px rgba(139, 149, 246, 0.24), 0 0 12px rgba(183, 148, 246, 0.7);
+}
+
+/* Custom Subtle Scrollbars */
+.starlight-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.starlight-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.starlight-scroll::-webkit-scrollbar-thumb {
+  background: rgba(165, 180, 252, 0.18);
+  border-radius: 999px;
+}
+
+.starlight-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(183, 148, 246, 0.36);
+}
+
+/* Animations */
+@keyframes manga-bubble-pop {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.84);
+  }
+  65% {
+    opacity: 1;
+    transform: translateY(-2px) scale(1.03);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-manga-bubble-pop {
+  animation: manga-bubble-pop 310ms cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+@keyframes bubbleSpringIn {
+  0% {
+    opacity: 0;
+    transform: translateY(8px) scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-bubble-in {
+  animation: bubbleSpringIn 220ms cubic-bezier(0.2, 0.9, 0.25, 1) forwards;
+}
+
+@keyframes popoverIn {
+  0% {
+    opacity: 0;
+    transform: translateY(6px) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-popover-in {
+  animation: popoverIn 170ms cubic-bezier(0.2, 0.9, 0.25, 1) forwards;
+}
+
+@keyframes starPulse {
+  0%, 100% {
+    opacity: 0.72;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.16);
+  }
+}
+
+.animate-star-pulse {
+  animation: starPulse 2.6s ease-in-out infinite;
+}

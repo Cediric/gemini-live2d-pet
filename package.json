@@ -1,0 +1,43 @@
+{
+  "name": "gemini-live2d-pet",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Gemini娘 (Gemini-chan) AI Desktop Pet — Zero-SDK WebGL2 39-part Live2D, Gemini 4 Hydrogen Brain, Screen Vision, Proactive Autonomous Behaviors & Shared Memory",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "vite --config config/vite.config.ts",
+    "build": "tsc --noEmit && vite build --config config/vite.config.ts",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview --config config/vite.config.ts",
+    "pet": "node scripts/launch-pet.mjs --prod",
+    "pet:dev": "node scripts/launch-pet.mjs --dev",
+    "bake:voices": "node scripts/bake-builtin-voices.mjs",
+    "package:exe": "npm run build && node scripts/package-exe.mjs"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "^0.10.22-rc.20250304",
+    "electron": "^35.1.5",
+    "koffi": "^2.10.3",
+    "lucide-react": "^0.577.0",
+    "msedge-tts": "^2.0.3",
+    "pinyin-pro": "^3.29.5",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.7",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@types/ws": "^8.18.1",
+    "@vitejs/plugin-react": "^4.5.0",
+    "pngjs": "^7.0.0",
+    "rcedit": "^5.0.1",
+    "tailwindcss": "^4.1.7",
+    "typescript": "~5.9.3",
+    "vite": "^6.3.5",
+    "ws": "^8.18.1"
+  }
+}

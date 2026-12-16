@@ -1,0 +1,310 @@
+{
+  "version": 2,
+  "schema": 2,
+  "characterId": "ai-gemini",
+  "defaultOutfitId": "starlight_idol",
+  "outfitsManifestSrc": "./characters/ai-gemini/outfits/outfits.json",
+  "legacyAliases": {
+    "aurora_coder": "starlight_hoodie",
+    "midnight_lounge": "astral_pajamas",
+    "celestial_gold": "prism_sailor",
+    "sakura_prism": "celestial_maid",
+    "eclipse_neon": "nebula_winter"
+  },
+  "clothingPartIds": [
+    "body_inner",
+    "skirt_ribbons",
+    "skirt_pleated",
+    "jacket_torso",
+    "arm_L",
+    "arm_R"
+  ],
+  "outfits": [
+    {
+      "id": "starlight_idol",
+      "name": "Starlight Idol",
+      "nameZh": "星辉原典·偶像礼服",
+      "icon": "🌟",
+      "tagline": "原版47层 Live2D 星辉歌姬装",
+      "description": "Gemini娘标志性的深空靛蓝、星幻紫罗兰与香槟金四芒星原典舞台装，支持全部47层精细骨骼、15种表情与9件动态配饰。",
+      "renderMode": "live2d_rig",
+      "thumbnailSrc": "./characters/ai-gemini/avatar.png",
+      "accent": "#818CF8",
+      "swatches": ["#2E2D63", "#A46CFF", "#F6F3FF", "#DFC29B"],
+      "partSrcOverrides": {},
+      "recommendedAccessories": {
+        "skirt_ribbons": true,
+        "acc_star_bell": true,
+        "acc_glasses": false,
+        "acc_tiara": false,
+        "acc_halo": false,
+        "acc_wand": false,
+        "acc_headphones": false,
+        "acc_blush_stickers": false,
+        "acc_star_wings": false
+      },
+      "ambientLighting": {
+        "tint": [1.0, 1.0, 1.0],
+        "rimColor": [0.68, 0.74, 1.0],
+        "rimStrength": 0.0
+      },
+      "contexts": ["default", "stage", "morning", "afternoon"]
+    },
+    {
+      "id": "starlight_hoodie",
+      "name": "Starlight Geek Hoodie",
+      "nameZh": "星夜极客·猫耳卫衣",
+      "icon": "🎧",
+      "tagline": "星夜连帽卫衣 + 条纹过膝袜",
+      "description": "慵懒酷飒的深空靛蓝拼接珍珠白星芒连帽卫衣、百褶短裙、条纹过膝袜与幻彩厚底鞋，写代码与深度专注时的专属战袍。",
+      "renderMode": "full_outfit_mesh",
+      "texturePath": "./characters/ai-gemini/outfits/starlight_hoodie.png",
+      "thumbnailSrc": "./characters/ai-gemini/outfits/starlight_hoodie.png",
+      "accent": "#60A5FA",
+      "swatches": ["#2B2E52", "#F4F6FF", "#8B7CFF", "#7DD3FC"],
+      "partSrcOverrides": {},
+      "recommendedAccessories": {},
+      "ambientLighting": {
+        "tint": [0.99, 1.0, 1.02],
+        "rimColor": [0.42, 0.78, 1.0],
+        "rimStrength": 0.12
+      },
+      "contexts": ["coding", "terminal", "chill"]
+    },
+    {
+      "id": "astral_pajamas",
+      "name": "Astral Cat Pajamas",
+      "nameZh": "星云软绵·猫爪睡衣",
+      "icon": "🌙",
+      "tagline": "星月滚边睡衣 + 紫猫毛绒拖鞋",
+      "description": "柔软珍珠紫白星月印花睡衣衬衫、荷叶边短裤、软绵针织袜与紫色猫脸毛绒拖鞋，深夜陪聊与安静小憩最安心治愈。",
+      "renderMode": "full_outfit_mesh",
+      "texturePath": "./characters/ai-gemini/outfits/astral_pajamas.png",
+      "thumbnailSrc": "./characters/ai-gemini/outfits/astral_pajamas.png",
+      "accent": "#C084FC",
+      "swatches": ["#F7F4FF", "#B794F6", "#F7D98C", "#A892D6"],
+      "partSrcOverrides": {},
+      "recommendedAccessories": {},
+      "ambientLighting": {
+        "tint": [0.98, 0.98, 1.02],
+        "rimColor": [0.76, 0.66, 1.0],
+        "rimStrength": 0.14
+      },
+      "contexts": ["late_night", "deep_night", "sleepy", "nap"]
+    },
+    {
+      "id": "prism_sailor",
+      "name": "Prism Star Sailor",
+      "nameZh": "双子星院·水手制服",
+      "icon": "🎀",
+      "tagline": "日系星空水手服 + 幻彩领结",
+      "description": "清爽挺括的藏青白双子星学院日系水手制服、幻彩星芒蝴蝶结、香槟金星纹百褶裙与星扣乐福鞋，查资料与学习专注满分气场。",
+      "renderMode": "full_outfit_mesh",
+      "texturePath": "./characters/ai-gemini/outfits/prism_sailor.png",
+      "thumbnailSrc": "./characters/ai-gemini/outfits/prism_sailor.png",
+      "accent": "#818CF8",
+      "swatches": ["#FFFFFF", "#2B3158", "#B4A5FF", "#E5C687"],
+      "partSrcOverrides": {},
+      "recommendedAccessories": {},
+      "ambientLighting": {
+        "tint": [1.0, 1.0, 1.01],
+        "rimColor": [0.68, 0.78, 1.0],
+        "rimStrength": 0.1
+      },
+      "contexts": ["writing", "browser", "study", "focus", "dawn"]
+    },
+    {
+      "id": "celestial_maid",
+      "name": "Celestial Tea Maid",
+      "nameZh": "星尘茶会·星空女仆",
+      "icon": "🍰",
+      "tagline": "纯白花边围裙 + 星空泡泡袖裙",
+      "description": "精致蕾丝发带、深空星尘泡泡袖女仆裙、荷叶纯白花边围裙、薰衣草蝴蝶结蕾丝过膝袜与蝴蝶结玛丽珍鞋，投喂小鱼干与甜蜜撒娇限定。",
+      "renderMode": "full_outfit_mesh",
+      "texturePath": "./characters/ai-gemini/outfits/celestial_maid.png",
+      "thumbnailSrc": "./characters/ai-gemini/outfits/celestial_maid.png",
+      "accent": "#F472B6",
+      "swatches": ["#2A274F", "#FFFFFF", "#DF9BFF", "#F5C6E2"],
+      "partSrcOverrides": {},
+      "recommendedAccessories": {},
+      "ambientLighting": {
+        "tint": [1.02, 0.99, 1.01],
+        "rimColor": [1.0, 0.7, 0.88],
+        "rimStrength": 0.12
+      },
+      "contexts": ["treat", "high_mood", "affection", "design"]
+    },
+    {
+      "id": "nebula_winter",
+      "name": "Nebula Fur Winter",
+      "nameZh": "极光星绒·毛领斗篷",
+      "icon": "❄️",
+      "tagline": "雪白毛领斗篷 + 针织毛球围巾",
+      "description": "软乎乎的雪白毛绒滚边星空斗篷大衣、奶白针织毛球围巾、幻紫星辰冬裙与毛边系带短靴，傍晚听歌与低电量贴心保暖专属。",
+      "renderMode": "full_outfit_mesh",
+      "texturePath": "./characters/ai-gemini/outfits/nebula_winter.png",
+      "thumbnailSrc": "./characters/ai-gemini/outfits/nebula_winter.png",
+      "accent": "#38BDF8",
+      "swatches": ["#2C3159", "#FFF8F2", "#A994F8", "#E6CA95"],
+      "partSrcOverrides": {},
+      "recommendedAccessories": {},
+      "ambientLighting": {
+        "tint": [0.99, 0.99, 1.02],
+        "rimColor": [0.74, 0.84, 1.0],
+        "rimStrength": 0.14
+      },
+      "contexts": ["evening", "music", "low_battery", "gaming"]
+    },
+    {
+      "id": "starlight_barefoot",
+      "name": "Starlight Barefoot Sundress",
+      "nameZh": "星海赤足·轻纱连衣裙",
+      "icon": "🌊",
+      "tagline": "珍珠星纱吊带裙 + 银色四芒星赤足脚链",
+      "description": "轻盈通透的珍珠星尘轻纱吊带裙、幻彩蝴蝶结丝带与精致四芒星银脚链，脱下鞋子光脚踩在星海微风里的梦幻居家态。",
+      "renderMode": "full_outfit_mesh",
+      "texturePath": "./characters/ai-gemini/outfits/starlight_barefoot.png",
+      "thumbnailSrc": "./characters/ai-gemini/outfits/starlight_barefoot.png",
+      "accent": "#A5B4FC",
+      "swatches": ["#F8F9FF", "#C4B5FD", "#DDD6FE", "#E0E7FF"],
+      "partSrcOverrides": {},
+      "recommendedAccessories": {},
+      "ambientLighting": {
+        "tint": [1.0, 1.0, 1.02],
+        "rimColor": [0.78, 0.84, 1.0],
+        "rimStrength": 0.12
+      },
+      "contexts": ["relax", "home", "barefoot", "chill", "afternoon"]
+    },
+    {
+      "id": "cozy_knit_barefoot",
+      "name": "Cozy Knit Barefoot",
+      "nameZh": "软萌赤足·星云针织毛衣",
+      "icon": "🧶",
+      "tagline": "奶白露肩绞花毛衣 + 薰衣草丝带赤足",
+      "description": "软乎乎的奶白星芒绞花露肩毛衣、深空荷叶短裤与薰衣草蝴蝶结赤足脚踝饰，窝在桌边安静陪你的慵懒治愈日常。",
+      "renderMode": "full_outfit_mesh",
+      "texturePath": "./characters/ai-gemini/outfits/cozy_knit_barefoot.png",
+      "thumbnailSrc": "./characters/ai-gemini/outfits/cozy_knit_barefoot.png",
+      "accent": "#DDD6FE",
+      "swatches": ["#FFFDF8", "#31325A", "#C4B5FD", "#E9D5FF"],
+      "partSrcOverrides": {},
+      "recommendedAccessories": {},
+      "ambientLighting": {
+        "tint": [1.01, 1.0, 0.99],
+        "rimColor": [0.84, 0.78, 1.0],
+        "rimStrength": 0.12
+      },
+      "contexts": ["cozy", "home", "barefoot", "evening", "reading"]
+    }
+  ],
+  "accessories": [
+    {
+      "id": "acc_glasses",
+      "partId": "acc_glasses",
+      "name": "Starlight Holo Glasses",
+      "nameZh": "星光全息眼镜",
+      "icon": "👓",
+      "description": "半框幻彩薰衣草青光眼镜，完美贴合异瞳视角，写代码时戴上超有学者气场",
+      "slot": "face",
+      "defaultVisible": false
+    },
+    {
+      "id": "acc_tiara",
+      "partId": "acc_tiara",
+      "name": "Gemini Star Tiara",
+      "nameZh": "双子星芒小皇冠",
+      "icon": "👑",
+      "description": "精致香槟金与四芒星水晶小皇冠，轻巧落在双猫耳之间的发顶",
+      "slot": "head",
+      "defaultVisible": false
+    },
+    {
+      "id": "acc_halo",
+      "partId": "acc_halo",
+      "name": "Twin-Star Orbital Halo",
+      "nameZh": "双子星轨光环",
+      "icon": "💫",
+      "description": "悬浮于头顶的幻彩双星轨道光环，随头部姿态轻盈漂浮发光",
+      "slot": "aura",
+      "defaultVisible": false
+    },
+    {
+      "id": "acc_wand",
+      "partId": "acc_wand",
+      "name": "Starlight Magic Wand",
+      "nameZh": "双子星辰魔法杖",
+      "icon": "🪄",
+      "description": "轻握在左手中的新月四芒星魔法杖，延伸金色星芒尾饰，施法动作自动显现",
+      "slot": "hand",
+      "defaultVisible": false,
+      "autoAction": "magic_cast"
+    },
+    {
+      "id": "acc_headphones",
+      "partId": "acc_headphones",
+      "name": "Starlight Studio Headphones",
+      "nameZh": "星轨监听耳机",
+      "icon": "🎧",
+      "description": "优雅挂于颈间的珍珠靛蓝双星灯效监听耳机，播放音乐时自动亮起陪伴听歌",
+      "slot": "neck",
+      "defaultVisible": false,
+      "autoMusicVibe": true
+    },
+    {
+      "id": "acc_blush_stickers",
+      "partId": "acc_blush_stickers",
+      "name": "Twin-Star Cheek Stickers",
+      "nameZh": "双子星辉脸颊贴纸",
+      "icon": "✨",
+      "description": "紧贴双颊肌肤的幻彩四芒星与星尘贴纸，随转头与鼓腮表情自然同步",
+      "slot": "face",
+      "defaultVisible": false
+    },
+    {
+      "id": "acc_star_wings",
+      "partId": "acc_star_wings",
+      "name": "Twin Starlight Wings",
+      "nameZh": "双子星光小羽翼",
+      "icon": "🪽",
+      "description": "半透明彩绘晶翼与香槟金星芒羽脉，随呼吸轻盈扇动并在跳跃与施法时闪耀振翅",
+      "slot": "back",
+      "defaultVisible": false
+    },
+    {
+      "id": "acc_star_bell",
+      "partId": "acc_star_bell",
+      "name": "Catgirl Starlight Bell",
+      "nameZh": "星辉猫猫小铃铛",
+      "icon": "🔔",
+      "description": "挂在立领V口处的香槟金四芒星猫铃铛与薰衣草双飘带，散步跳跃时会俏皮摆动轻颤",
+      "slot": "neck",
+      "defaultVisible": false
+    },
+    {
+      "id": "skirt_ribbons",
+      "partId": "skirt_ribbons",
+      "name": "Starlight Skirt Ribbons",
+      "nameZh": "华丽垂星飘带",
+      "icon": "🎀",
+      "description": "自由切换轻便日常态（隐藏飘带）与华丽舞台飘带态（显示飘带）",
+      "slot": "outfit",
+      "defaultVisible": true
+    }
+  ],
+  "autoCircadianRules": {
+    "dawn": "prism_sailor",
+    "morning": "starlight_idol",
+    "afternoon": "starlight_idol",
+    "evening": "nebula_winter",
+    "late_night": "astral_pajamas",
+    "deep_night": "astral_pajamas"
+  },
+  "autoAppCategoryRules": {
+    "coding": "starlight_hoodie",
+    "writing": "prism_sailor",
+    "browser": "prism_sailor",
+    "design": "celestial_maid",
+    "gaming": "nebula_winter"
+  }
+}

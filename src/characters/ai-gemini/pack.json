@@ -1,0 +1,212 @@
+{
+  "schema": 1,
+  "id": "ai-gemini",
+  "creator": {
+    "name": "ZipZipPipe",
+    "url": "https://www.pixiv.net/artworks/148186519"
+  },
+  "order": 1,
+  "collection": "ai-girls",
+  "accent": "#9095EA",
+  "assetBase": "./characters/ai-gemini",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.1,
+      "offsetY": 6
+    }
+  },
+  "expressions": [
+    {
+      "id": "love",
+      "name": "Affection / Purr",
+      "nameZh": "心动享受",
+      "accent": "#F472B6",
+      "description": "被摸头时的幸福眯眼脸红",
+      "params": {
+        "ParamEyeLOpen": 0.0,
+        "ParamEyeROpen": 0.0,
+        "ParamEyeLSmile": 1.0,
+        "ParamEyeRSmile": 1.0,
+        "ParamEyeStarry": 0.4,
+        "ParamBrowLY": 0.35,
+        "ParamBrowRY": 0.35,
+        "ParamBrowLAngle": 0.35,
+        "ParamBrowRAngle": 0.35,
+        "ParamBrowLForm": 0.35,
+        "ParamBrowRForm": 0.35,
+        "ParamMouthOpenY": 0.24,
+        "ParamMouthForm": 1.0,
+        "ParamCheek": 1.0,
+        "ParamAngleZ": 6.5,
+        "ParamCatEarGlow": 1.35
+      }
+    },
+    {
+      "id": "curious",
+      "name": "Curious",
+      "nameZh": "歪头好奇",
+      "accent": "#60A5FA",
+      "description": "歪头眨眼打量屏幕",
+      "params": {
+        "ParamEyeLOpen": 1.12,
+        "ParamEyeROpen": 1.05,
+        "ParamEyeStarry": 0.3,
+        "ParamBrowLY": 0.55,
+        "ParamBrowRY": 0.15,
+        "ParamBrowLAngle": 0.28,
+        "ParamBrowRAngle": -0.1,
+        "ParamMouthOpenY": 0.22,
+        "ParamMouthForm": 0.1,
+        "ParamMouthFunnel": 0.42,
+        "ParamMouthPucker": 0.32,
+        "ParamCheek": 0.35,
+        "ParamAngleZ": -9.0,
+        "ParamCatEarGlow": 1.2
+      }
+    },
+    {
+      "id": "pouty",
+      "name": "Pouty",
+      "nameZh": "委屈嘟嘴",
+      "accent": "#FB7185",
+      "description": "被冷落或被捏脸时的委屈鼓嘴",
+      "params": {
+        "ParamEyeLOpen": 0.84,
+        "ParamEyeROpen": 0.84,
+        "ParamBrowLY": -0.15,
+        "ParamBrowRY": -0.15,
+        "ParamBrowLAngle": 0.65,
+        "ParamBrowRAngle": 0.65,
+        "ParamBrowLForm": -0.35,
+        "ParamBrowRForm": -0.35,
+        "ParamMouthOpenY": 0.1,
+        "ParamMouthForm": -0.75,
+        "ParamMouthPucker": 0.95,
+        "ParamMouthFunnel": 0.25,
+        "ParamCheekPuff": 0.88,
+        "ParamCheek": 0.78,
+        "ParamAngleZ": -4.0,
+        "ParamCatEarGlow": 0.55
+      }
+    },
+    {
+      "id": "coding",
+      "name": "Focus Companion",
+      "nameZh": "认真陪跑",
+      "accent": "#818CF8",
+      "description": "专注陪你写代码/学习的模样",
+      "params": {
+        "ParamEyeLOpen": 0.88,
+        "ParamEyeROpen": 0.88,
+        "ParamEyeLSmile": 0.2,
+        "ParamEyeRSmile": 0.2,
+        "ParamEyeStarry": 0.15,
+        "ParamBrowLY": -0.18,
+        "ParamBrowRY": -0.18,
+        "ParamBrowLAngle": -0.22,
+        "ParamBrowRAngle": -0.22,
+        "ParamMouthOpenY": 0.0,
+        "ParamMouthForm": 0.32,
+        "ParamCheek": 0.25,
+        "ParamAngleY": -4.0,
+        "ParamCatEarGlow": 1.1
+      }
+    },
+    {
+      "id": "proud",
+      "name": "Proud / Praise Me",
+      "nameZh": "骄傲求夸",
+      "accent": "#FBBF24",
+      "description": "仰头闭眼自信求夸夸",
+      "params": {
+        "ParamEyeLOpen": 0.0,
+        "ParamEyeROpen": 0.0,
+        "ParamEyeLSmile": 0.92,
+        "ParamEyeRSmile": 0.92,
+        "ParamBrowLY": 0.52,
+        "ParamBrowRY": 0.52,
+        "ParamBrowLAngle": -0.15,
+        "ParamBrowRAngle": -0.15,
+        "ParamMouthOpenY": 0.52,
+        "ParamMouthForm": 0.95,
+        "ParamCheek": 0.65,
+        "ParamAngleY": 7.0,
+        "ParamAngleZ": 4.5,
+        "ParamCatEarGlow": 1.45
+      }
+    },
+    {
+      "id": "starry_burst",
+      "name": "Starlight Burst",
+      "nameZh": "星辉爆发",
+      "accent": "#38BDF8",
+      "description": "双眸璀璨星芒 + 超级元气开心",
+      "params": {
+        "ParamEyeLOpen": 1.18,
+        "ParamEyeROpen": 1.18,
+        "ParamEyeLSmile": 0.58,
+        "ParamEyeRSmile": 0.58,
+        "ParamEyeStarry": 1.0,
+        "ParamBrowLY": 0.72,
+        "ParamBrowRY": 0.72,
+        "ParamBrowLAngle": 0.28,
+        "ParamBrowRAngle": 0.28,
+        "ParamBrowLForm": 0.52,
+        "ParamBrowRForm": 0.52,
+        "ParamMouthOpenY": 0.88,
+        "ParamMouthForm": 1.0,
+        "ParamCheek": 0.85,
+        "ParamCatEarGlow": 1.6
+      }
+    },
+    {
+      "id": "teasing",
+      "name": "Playful Tease",
+      "nameZh": "俏皮吐槽",
+      "accent": "#C084FC",
+      "description": "坏笑眨眼吐舌头",
+      "params": {
+        "ParamEyeLOpen": 0.0,
+        "ParamEyeROpen": 0.95,
+        "ParamEyeLSmile": 1.0,
+        "ParamEyeRSmile": 0.35,
+        "ParamBrowLY": 0.3,
+        "ParamBrowRY": -0.15,
+        "ParamBrowLAngle": 0.2,
+        "ParamBrowRAngle": -0.3,
+        "ParamMouthOpenY": 0.62,
+        "ParamMouthForm": 0.88,
+        "ParamMouthTongueOut": 0.85,
+        "ParamMouthX": 0.35,
+        "ParamCheek": 0.62,
+        "ParamAngleZ": 5.5,
+        "ParamCatEarGlow": 1.25
+      }
+    }
+  ],
+  "license": "ZipZipPipe open-sharing statement (non-commercial)",
+  "i18n": {
+    "zh-CN": {
+      "name": "Gemini 娘",
+      "studioTitle": "Gemini 娘 Desktop Pet",
+      "tagline": "AI 桌面星伴 · 39 部件精拆",
+      "featureHint": "异瞳星辉猫娘：支持看屏幕、共享记忆、主动互动、摸头物理反馈与 Gemini 4 Hydrogen 大脑",
+      "keywords": "Gemini 娘 猫耳星辉 gemini 桌宠 desktop pet"
+    },
+    "en": {
+      "name": "Gemini-chan",
+      "studioTitle": "Gemini-chan Desktop Pet",
+      "tagline": "AI Desktop Companion · 39 Parts",
+      "featureHint": "Heterochromia Starlit Catgirl: screen vision, shared memory, proactive life, petting physics & Gemini 4 Hydrogen",
+      "keywords": "Gemini-chan Starlit Cat Girl gemini desktop pet"
+    }
+  }
+}
