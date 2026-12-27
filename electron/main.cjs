@@ -40,6 +40,7 @@ const {
   readDroppedFile,
   normalizeOutfitId,
 } = require('./services/desktopWorldService.cjs');
+const { createAcpClientService } = require('./services/acpClientService.cjs');
 const { createGeminiBrainService } = require('./services/geminiBrainService.cjs');
 const { createProactiveScheduler } = require('./services/proactiveScheduler.cjs');
 
@@ -395,6 +396,7 @@ let memoryService = null;
 let visionService = null;
 let ttsService = null;
 let worldService = null;
+let acpClientService = null;
 let brainService = null;
 let proactiveScheduler = null;
 
@@ -1994,6 +1996,7 @@ function safeIsApiConfigured() {
     return Boolean(configStore.hasApiKey());
   }
   const cfg = safeGetConfig();
+  if (cfg && cfg.apiProvider === 'acp') return true;
   return Boolean(cfg && (cfg.hasApiKey || (typeof cfg.apiKey === 'string' && cfg.apiKey.trim().length > 0)));
 }
 
@@ -2066,6 +2069,10 @@ function initServices() {
     },
   });
 
+  acpClientService = createAcpClientService({
+    cwd: USER_DATA_ROOT,
+  });
+
   brainService = createGeminiBrainService({
     projectRoot: USER_DATA_ROOT,
     configStore,
@@ -2073,6 +2080,7 @@ function initServices() {
     screenVisionService: visionService,
     desktopWorldService: worldService,
     ttsService,
+    acpClientService,
   });
 
   proactiveScheduler = createProactiveScheduler({
@@ -3249,6 +3257,10 @@ function setupIpc() {
   });
 
   // --- Companion Core State & Config ---
+  ipcMain.handle('companion:list-acp-models', async (_event, options) => {
+    if (!acpClientService) return { ok: false, models: [], error: 'ACP 服务尚未启动' };
+    return acpClientService.listModels(options || {});
+  });
   ipcMain.handle('companion:get-state-bundle', async () => {
     const config = safeGetPublicConfig();
     const vitals = safeGetVitals();
@@ -3872,6 +3884,7 @@ function cleanupResources() {
   stopService(visionService);
   stopService(memoryService);
   stopService(ttsService);
+  stopService(acpClientService);
 
   if (staticServer) {
     try {

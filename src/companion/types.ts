@@ -557,7 +557,7 @@ export interface WardrobeManifest {
 }
 
 export type ThinkingLevel = 'low' | 'medium' | 'high';
-export type ApiProviderMode = 'gemini-native' | 'openai-compatible';
+export type ApiProviderMode = 'acp' | 'gemini-native' | 'openai-compatible';
 export type TtsMode =
   | 'fish-audio'
   | 'genie-tts'
@@ -594,7 +594,7 @@ export interface TtsBankStatus {
 }
 
 export interface CompanionConfig {
-  // Gemini Hydrogen API Settings
+  // Gemini Hydrogen API / ACP Settings
   apiKey: string;
   hasApiKey?: boolean;
   apiProvider: ApiProviderMode;
@@ -602,6 +602,9 @@ export interface CompanionConfig {
   model: string;
   thinkingLevel: ThinkingLevel;
   temperature: number;
+  acpCommand?: string;
+  acpArgs?: string;
+  acpModel?: string;
 
   // Persona & User Identity
   userName: string;
@@ -875,6 +878,7 @@ export interface GeminiPetBridgeAPI {
   closePet(): void;
 
   // Companion Core State & Config
+  listAcpModels(options?: { acpCommand?: string; acpArgs?: string; forceRefresh?: boolean }): Promise<{ ok: boolean; models: { modelId: string; name: string }[]; agentInfo?: { name?: string; version?: string } | null; error?: string | null }>;
   getStateBundle(): Promise<CompanionStateBundle>;
   updateConfig(patch: Partial<CompanionConfig>): Promise<CompanionConfig>;
   testApiConnection(override?: Partial<CompanionConfig>): Promise<{ ok: boolean; latencyMs: number; model: string; reply?: string; error?: string }>;

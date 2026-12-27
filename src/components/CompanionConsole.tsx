@@ -321,6 +321,13 @@ export const CompanionConsole: React.FC<CompanionConsoleProps> = ({
   const [apiKeyDraft, setApiKeyDraft] = useState('');
   const [baseUrlDraft, setBaseUrlDraft] = useState('');
   const [modelDraft, setModelDraft] = useState('gemini-4-hydrogen');
+  const [acpCommandDraft, setAcpCommandDraft] = useState('agy');
+  const [acpArgsDraft, setAcpArgsDraft] = useState('acp --stdio');
+  const [acpModelDraft, setAcpModelDraft] = useState('');
+  const [acpModels, setAcpModels] = useState<{ modelId: string; name: string }[]>([]);
+  const [loadingAcpModels, setLoadingAcpModels] = useState(false);
+  const [acpModelsLoaded, setAcpModelsLoaded] = useState(false);
+  const acpModelsRequest = useRef(0);
   const [userNameDraft, setUserNameDraft] = useState('主人');
   const [petNameDraft, setPetNameDraft] = useState('Gemini娘');
   const [personaDraft, setPersonaDraft] = useState('');
@@ -344,6 +351,28 @@ export const CompanionConsole: React.FC<CompanionConsoleProps> = ({
   const [ttsPromptTextDraft, setTtsPromptTextDraft] = useState('');
   const [savedToast, setSavedToast] = useState<string | null>(null);
 
+  const loadAcpModels = useCallback(async (acpCommand: string, acpArgs: string, forceRefresh = false) => {
+    const request = ++acpModelsRequest.current;
+    setLoadingAcpModels(true);
+    try {
+      const result = await bridge.listAcpModels({ acpCommand, acpArgs, forceRefresh });
+      if (request !== acpModelsRequest.current) return;
+      setAcpModels(result.ok ? result.models : []);
+      setAcpModelsLoaded(result.ok);
+    } catch {
+      if (request === acpModelsRequest.current) { setAcpModels([]); setAcpModelsLoaded(false); }
+    } finally {
+      if (request === acpModelsRequest.current) setLoadingAcpModels(false);
+    }
+  }, [bridge]);
+
+  useEffect(() => {
+    if (config.apiProvider === 'acp') {
+      void loadAcpModels(config.acpCommand || 'agy', config.acpArgs ?? 'acp --stdio');
+    }
+    return () => { acpModelsRequest.current += 1; };
+  }, [config.apiProvider, config.acpCommand, config.acpArgs, loadAcpModels]);
+
   const flashToast = useCallback((msg: string) => {
     setSavedToast(msg);
     window.setTimeout(() => {
@@ -355,11 +384,17 @@ export const CompanionConsole: React.FC<CompanionConsoleProps> = ({
     setApiKeyDraft(cfg.apiKey ?? '');
     setBaseUrlDraft(cfg.baseUrl ?? 'https://generativelanguage.googleapis.com');
     setModelDraft(cfg.model || 'gemini-4-hydrogen');
+    setAcpCommandDraft(cfg.acpCommand || 'agy');
+    setAcpArgsDraft(cfg.acpArgs ?? 'acp --stdio');
+    setAcpModelDraft(cfg.acpModel || '');
     setUserNameDraft(cfg.userName || '主人');
     setPetNameDraft(cfg.petName || 'Gemini娘');
     setPersonaDraft(cfg.customPersonaPrompt || '');
     setIncludeScreen(Boolean(cfg.includeScreenInChatByDefault));
-    setApiConfigured(Boolean(cfg.hasApiKey || (cfg.apiKey && cfg.apiKey.trim().length > 0)));
+    setApiConfigured(
+      cfg.apiProvider === 'acp' ||
+      Boolean(cfg.hasApiKey || (cfg.apiKey && cfg.apiKey.trim().length > 0))
+    );
     setTtsApiKeyDraft(cfg.ttsApiKey ?? '');
     setTtsBaseUrlDraft(cfg.ttsBaseUrl || 'https://api.fish.audio');
     setTtsModelDraft(cfg.ttsModel || 's3-pro-free');
@@ -434,7 +469,10 @@ export const CompanionConsole: React.FC<CompanionConsoleProps> = ({
       bridge.onConfigUpdate((next) => {
         const merged = { ...DEFAULT_COMPANION_CONFIG, ...next };
         setConfig(merged);
-        setApiConfigured(Boolean(merged.hasApiKey || (merged.apiKey && merged.apiKey.trim().length > 0)));
+        setApiConfigured(
+          merged.apiProvider === 'acp' ||
+          Boolean(merged.hasApiKey || (merged.apiKey && merged.apiKey.trim().length > 0))
+        );
         if (merged.activeOutfitId) {
           const norm = normalizeOutfitId(merged.activeOutfitId);
           setWardrobeState((prev) =>
@@ -544,7 +582,10 @@ export const CompanionConsole: React.FC<CompanionConsoleProps> = ({
     async (patch: Partial<CompanionConfig>, toastMsg?: string) => {
       const updated = await bridge.updateConfig(patch);
       setConfig(updated);
-      setApiConfigured(Boolean(updated.hasApiKey || (updated.apiKey && updated.apiKey.trim().length > 0)));
+      setApiConfigured(
+        updated.apiProvider === 'acp' ||
+        Boolean(updated.hasApiKey || (updated.apiKey && updated.apiKey.trim().length > 0))
+      );
       if (toastMsg) flashToast(toastMsg);
       void bridge.getApiUsage?.()?.then((u) => {
         if (u) setApiUsage(u);
@@ -1050,6 +1091,9 @@ export const CompanionConsole: React.FC<CompanionConsoleProps> = ({
         apiKey: apiKeyDraft.trim(),
         baseUrl: baseUrlDraft.trim() || 'https://generativelanguage.googleapis.com',
         model: modelDraft.trim() || 'gemini-4-hydrogen',
+        acpCommand: acpCommandDraft.trim() || 'agy',
+        acpArgs: acpArgsDraft.trim(),
+        acpModel: acpModelDraft.trim(),
       },
       '模型连接配置已保存'
     );
@@ -1063,6 +1107,9 @@ export const CompanionConsole: React.FC<CompanionConsoleProps> = ({
         apiKey: apiKeyDraft.trim(),
         baseUrl: baseUrlDraft.trim() || 'https://generativelanguage.googleapis.com',
         model: modelDraft.trim() || 'gemini-4-hydrogen',
+        acpCommand: acpCommandDraft.trim() || 'agy',
+        acpArgs: acpArgsDraft.trim(),
+        acpModel: acpModelDraft.trim(),
         apiProvider: config.apiProvider,
         thinkingLevel: config.thinkingLevel,
       };
@@ -3194,16 +3241,21 @@ export const CompanionConsole: React.FC<CompanionConsoleProps> = ({
                       : 'bg-amber-500/20 text-amber-200 border-amber-400/35'
                   }`}
                 >
-                  {apiConfigured ? 'API 已配置' : '离线模式'}
+                  {apiConfigured
+                    ? config.apiProvider === 'acp'
+                      ? 'ACP 就绪'
+                      : 'API 已配置'
+                    : '离线模式'}
                 </span>
               </div>
 
               {/* Provider Toggle */}
-              <div className="grid grid-cols-2 gap-1.5 p-1 rounded-xl bg-indigo-950/65 border border-indigo-200/12">
+              <div className="grid grid-cols-3 gap-1.5 p-1 rounded-xl bg-indigo-950/65 border border-indigo-200/12">
                 {(
                   [
-                    { id: 'gemini-native', label: 'Google Gemini 原生 API' },
-                    { id: 'openai-compatible', label: 'OpenAI 兼容中转站' },
+                    { id: 'acp', label: 'ACP 本地协议' },
+                    { id: 'gemini-native', label: 'Gemini 原生 API' },
+                    { id: 'openai-compatible', label: 'OpenAI 兼容站' },
                   ] as const
                 ).map((p) => {
                   const active = config.apiProvider === p.id;
@@ -3212,6 +3264,10 @@ export const CompanionConsole: React.FC<CompanionConsoleProps> = ({
                       key={p.id}
                       type="button"
                       onClick={() => {
+                        if (p.id === 'acp') {
+                          void patchConfig({ apiProvider: 'acp' });
+                          return;
+                        }
                         const nextBase =
                           p.id === 'gemini-native'
                             ? 'https://generativelanguage.googleapis.com'
@@ -3233,7 +3289,65 @@ export const CompanionConsole: React.FC<CompanionConsoleProps> = ({
                 })}
               </div>
 
+              {/* ACP Settings */}
+              {config.apiProvider === 'acp' && (
+                <div className="space-y-2 p-2.5 rounded-xl bg-indigo-950/55 border border-indigo-200/15">
+                  <div className="text-[11px] text-emerald-200/90 leading-relaxed">
+                    通过本地 ACP（Agent Client Protocol）stdio 协议驱动，无需填写 API Key。默认调用 <code className="px-1 rounded bg-white/10">agy acp --stdio</code>。
+                  </div>
+                  <div className="grid grid-cols-2 gap-2">
+                    <div className="space-y-1">
+                      <label className="text-[11px] font-medium text-indigo-200/85 block">ACP 命令</label>
+                      <input
+                        type="text"
+                        value={acpCommandDraft}
+                        onChange={(e) => setAcpCommandDraft(e.target.value)}
+                        placeholder="agy"
+                        className="w-full px-3 py-1.5 rounded-xl bg-indigo-950/75 border border-indigo-200/18 text-xs font-mono-num text-white placeholder:text-indigo-300/40 focus:outline-none focus:border-purple-400/60"
+                      />
+                    </div>
+                    <div className="space-y-1">
+                      <label className="text-[11px] font-medium text-indigo-200/85 block">启动参数</label>
+                      <input
+                        type="text"
+                        value={acpArgsDraft}
+                        onChange={(e) => setAcpArgsDraft(e.target.value)}
+                        placeholder="acp --stdio"
+                        className="w-full px-3 py-1.5 rounded-xl bg-indigo-950/75 border border-indigo-200/18 text-xs font-mono-num text-white placeholder:text-indigo-300/40 focus:outline-none focus:border-purple-400/60"
+                      />
+                    </div>
+                  </div>
+                  <div className="space-y-1">
+                    <label className="text-[11px] font-medium text-indigo-200/85 block">ACP 模型 ID（可选，留空使用默认）</label>
+                    <div className="flex gap-1.5">
+                      <select value={acpModelDraft}
+                        onChange={(e) => setAcpModelDraft(e.target.value)}
+                        aria-label="选择 ACP 模型"
+                        className="min-w-0 flex-1 px-3 py-1.5 rounded-xl bg-indigo-950/75 border border-indigo-200/18 text-xs text-white focus:outline-none focus:border-purple-400/60">
+                        <option value="">使用 ACP 默认模型（留空）</option>
+                        {acpModelDraft && !acpModels.some((model) => model.modelId === acpModelDraft) && <option value={acpModelDraft}>{acpModelDraft}（自定义）</option>}
+                        {acpModels.map((model) => <option key={model.modelId} value={model.modelId}>{model.name}</option>)}
+                      </select>
+                      <button type="button" title="刷新模型列表" aria-label="刷新模型列表" disabled={loadingAcpModels}
+                        onClick={() => void loadAcpModels(acpCommandDraft, acpArgsDraft, true)}
+                        className="w-8 h-8 shrink-0 rounded-xl bg-indigo-950/75 border border-indigo-200/18 text-indigo-200 hover:bg-indigo-500/20 disabled:opacity-50 flex items-center justify-center cursor-pointer">
+                        <RefreshCw className={`w-3.5 h-3.5 ${loadingAcpModels ? 'animate-spin' : ''}`} />
+                      </button>
+                    </div>
+                    <div className="text-[10px] text-indigo-300/75" role="status">{loadingAcpModels ? '正在读取模型列表…' : acpModelsLoaded ? `已读取 ${acpModels.length} 个模型` : '模型列表暂不可用，可手动输入'}</div>
+                    <input
+                      type="text"
+                      value={acpModelDraft}
+                      onChange={(e) => setAcpModelDraft(e.target.value)}
+                      placeholder="例如 gemini-helium-medium（留空自动使用 ACP 默认模型）"
+                      className="w-full px-3 py-1.5 rounded-xl bg-indigo-950/75 border border-indigo-200/18 text-xs font-mono-num text-white placeholder:text-indigo-300/40 focus:outline-none focus:border-purple-400/60"
+                    />
+                  </div>
+                </div>
+              )}
+
               {/* API Key Input */}
+              {config.apiProvider !== 'acp' && (
               <div className="space-y-1.5">
                 <label className="text-[11px] font-medium text-indigo-200/85 block">API Key</label>
                 <div className="flex gap-1.5">
@@ -3272,8 +3386,10 @@ export const CompanionConsole: React.FC<CompanionConsoleProps> = ({
                   )}
                 </div>
               </div>
+              )}
 
               {/* Model Presets + Custom Input */}
+              {config.apiProvider !== 'acp' && (<>
               <div className="space-y-1.5">
                 <label className="text-[11px] font-medium text-indigo-200/85 block">模型 ID</label>
                 <div className="flex flex-wrap gap-1.5">
@@ -3344,6 +3460,7 @@ export const CompanionConsole: React.FC<CompanionConsoleProps> = ({
               </div>
 
               {/* Base URL Override */}
+              </>)}
               <div className="space-y-1.5">
                 <label className="text-[11px] font-medium text-indigo-200/85 block">
                   Base URL（反代 / 中转站地址）
