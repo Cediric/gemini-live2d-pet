@@ -4,13 +4,16 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const DEFAULT_CONFIG = Object.freeze({
-  // Gemini Hydrogen API Settings
+  // Gemini Hydrogen API / Optional ACP Settings
   apiKey: '',
   apiProvider: 'gemini-native',
   baseUrl: 'https://generativelanguage.googleapis.com',
   model: 'gemini-4-hydrogen',
   thinkingLevel: 'low',
   temperature: 0.85,
+  acpCommand: 'agy',
+  acpArgs: 'acp --stdio',
+  acpModel: '',
 
   // API Cost Control & Daily Budget (Wave 11)
   dailyApiCallBudget: 30,
@@ -144,7 +147,7 @@ function normalizeOutfitId(raw, fallback = 'starlight_idol') {
   return fallback;
 }
 
-const VALID_PROVIDERS = new Set(['gemini-native', 'openai-compatible']);
+const VALID_PROVIDERS = new Set(['acp', 'gemini-native', 'openai-compatible']);
 const VALID_THINKING_LEVELS = new Set(['low', 'medium', 'high']);
 const VALID_TTS_MODES = new Set([
   'fish-audio',
@@ -288,6 +291,15 @@ function sanitizeConfigObject(base, patch) {
   }
   if (typeof patch.model === 'string' && patch.model.trim()) {
     next.model = patch.model.trim();
+  }
+  if (typeof patch.acpCommand === 'string') {
+    next.acpCommand = patch.acpCommand.trim().slice(0, 260) || DEFAULT_CONFIG.acpCommand;
+  }
+  if (typeof patch.acpArgs === 'string') {
+    next.acpArgs = patch.acpArgs.trim().slice(0, 512);
+  }
+  if (typeof patch.acpModel === 'string') {
+    next.acpModel = patch.acpModel.trim().slice(0, 128);
   }
   if (typeof patch.thinkingLevel === 'string' && VALID_THINKING_LEVELS.has(patch.thinkingLevel)) {
     next.thinkingLevel = patch.thinkingLevel;
@@ -740,6 +752,7 @@ function createConfigStore(projectRoot, onChange) {
   }
 
   function hasApiKey() {
+    if (nonSecretConfig.apiProvider === 'acp') return true;
     return Boolean(resolveApiKey());
   }
 

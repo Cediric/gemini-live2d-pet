@@ -63,6 +63,9 @@ const geminiPetAPI = {
   },
 
   // Companion Core State & Config
+  listAcpModels(options) {
+    return ipcRenderer.invoke('companion:list-acp-models', options);
+  },
   getStateBundle() {
     return ipcRenderer.invoke('companion:get-state-bundle');
   },

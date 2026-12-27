@@ -558,10 +558,29 @@ function redactSensitiveTokens(text) {
   return out;
 }
 
+function getActiveModelLabel(cfg) {
+  if (!cfg) return 'offline-demo';
+  if (cfg.apiProvider === 'acp') {
+    const model = typeof cfg.acpModel === 'string' && cfg.acpModel.trim() ? cfg.acpModel.trim() : 'default';
+    return `acp:${model}`;
+  }
+  return cfg.model || 'gemini-4-hydrogen';
+}
+
 function formatFriendlyApiError(err, cfg = {}) {
   const status = Number(err && err.status) || 0;
   const msg = String((err && err.message) || err || '');
-  const modelName = cfg.model || 'gemini-4-hydrogen';
+  const modelName = getActiveModelLabel(cfg);
+
+  if (cfg.apiProvider === 'acp') {
+    const shortErr = msg.replace(/\s+/g, ' ').trim().slice(0, 120);
+    return {
+      code: status || 'ACP_ERROR',
+      hint: `ACP 通道（${modelName}）连接失败${shortErr ? `：${shortErr}` : ''}。请检查本机 agy CLI 是否可用、ACP 命令与参数是否正确，以及 CLI 登录态是否有效哦～`,
+      action: 'shy_wiggle',
+      expression: 'surprised',
+    };
+  }
 
   if (status === 402 || /\bHTTP\s*402\b|payment required|insufficient_quota|balance/i.test(msg)) {
     return {
@@ -676,7 +695,8 @@ function resolveDependencies(args) {
       arg1.screenVisionService ||
       arg1.desktopWorldService ||
       arg1.worldService ||
-      arg1.ttsService)
+      arg1.ttsService ||
+      arg1.acpClientService)
   ) {
     return {
       configStore: arg1.configStore,
@@ -684,6 +704,7 @@ function resolveDependencies(args) {
       screenVisionService: arg1.screenVisionService || arg1.screenService || arg1.visionService,
       desktopWorldService: arg1.desktopWorldService || arg1.worldService || null,
       ttsService: arg1.ttsService || arg1.tts,
+      acpClientService: arg1.acpClientService || null,
       onVitalsUpdate: arg1.onVitalsUpdate,
       apiUsagePath: typeof arg1.apiUsagePath === 'string' ? arg1.apiUsagePath : null,
       projectRoot: typeof arg1.projectRoot === 'string' ? arg1.projectRoot : null,
@@ -696,6 +717,7 @@ function resolveDependencies(args) {
   let screenVisionService = null;
   let desktopWorldService = null;
   let ttsService = null;
+  let acpClientService = null;
   let onVitalsUpdate = null;
 
   for (const item of [arg1, arg2, arg3, arg4, arg5, arg6]) {
@@ -705,7 +727,9 @@ function resolveDependencies(args) {
       continue;
     }
     if (typeof item !== 'object') continue;
-    if (typeof item.getConfig === 'function' && typeof item.getPublicConfig === 'function') {
+    if (typeof item.runPrompt === 'function') {
+      acpClientService = item;
+    } else if (typeof item.getConfig === 'function' && typeof item.getPublicConfig === 'function') {
       configStore = item;
     } else if (typeof item.buildPromptContext === 'function' && typeof item.getVitals === 'function') {
       memoryService = item;
@@ -730,6 +754,7 @@ function resolveDependencies(args) {
     screenVisionService,
     desktopWorldService,
     ttsService,
+    acpClientService,
     onVitalsUpdate,
     apiUsagePath: null,
     projectRoot: null,
@@ -963,11 +988,19 @@ function createGeminiBrainService(...args) {
     memoryService,
     screenVisionService,
     ttsService,
+    acpClientService,
     onVitalsUpdate,
     apiUsagePath,
     projectRoot,
   } = deps;
   let desktopWorldService = deps.desktopWorldService || null;
+
+  function isProviderReady(cfg) {
+    if (!cfg) return false;
+    if (cfg.apiProvider === 'acp') return true;
+    return Boolean(cfg.apiKey);
+  }
+
   let latestWorldState = null;
   let lastWorldAiAt = 0;
 
@@ -1070,8 +1103,12 @@ function createGeminiBrainService(...args) {
   }
 
   function canSpendApiCall(cfg, { purpose = 'llm', allowInCostSaver = false } = {}) {
-    if (!cfg || !cfg.apiKey) {
+    if (!isProviderReady(cfg)) {
       return { allowed: false, reason: 'no_api_key' };
+    }
+    // ACP runs through local CLI protocol (no direct paid API key quota)
+    if (cfg.apiProvider === 'acp') {
+      return { allowed: true, reason: 'ok', purpose };
     }
     if (!allowInCostSaver && isApiCostSaverEnabled(cfg)) {
       return { allowed: false, reason: 'cost_saver_mode' };
@@ -1697,6 +1734,22 @@ function createGeminiBrainService(...args) {
   }
 
   async function callModel(cfg, systemPrompt, historyTurns, userText, imageObj, opts = {}) {
+    if (cfg.apiProvider === 'acp') {
+      if (!acpClientService || typeof acpClientService.runPrompt !== 'function') {
+        throw new Error('ACP 服务尚未初始化');
+      }
+      return acpClientService.runPrompt({
+        systemPrompt,
+        historyTurns,
+        userText,
+        imageObj,
+        jsonMode: opts.jsonMode !== false,
+        timeoutMs: opts.timeoutMs || API_TIMEOUT_MS,
+        acpCommand: cfg.acpCommand || 'agy',
+        acpArgs: cfg.acpArgs || 'acp --stdio',
+        acpModel: cfg.acpModel || '',
+      });
+    }
     if (!opts.bypassBudget) {
       const budgetState = ensureTodayApiUsage();
       const budget = getDailyBudgetLimit(cfg);
@@ -5993,10 +6046,10 @@ function createGeminiBrainService(...args) {
       });
     }
 
-    const apiConfigured = Boolean(cfg.apiKey);
+    const apiConfigured = isProviderReady(cfg);
     let parsedResult;
     let usedApi = false;
-    let modelUsed = apiConfigured ? cfg.model || 'gemini-4-hydrogen' : 'offline-demo';
+    let modelUsed = apiConfigured ? getActiveModelLabel(cfg) : 'offline-demo';
 
     // Detect & register natural-language starlight reminders (works both online & offline!)
     let reminderCreated = null;
@@ -6733,7 +6786,7 @@ function createGeminiBrainService(...args) {
     const isScheduledProactiveVision = trigger === 'proactive_vision';
     const allowBgVision = isExplicitManualObserve || Boolean(cfg.autoProactiveVision);
     const observeBudgetCheck =
-      Boolean(cfg.apiKey) && allowBgVision
+      isProviderReady(cfg) && allowBgVision
         ? canSpendApiCall(cfg, {
             purpose: isExplicitManualObserve ? 'manual_observe' : 'proactive_vision',
             allowInCostSaver:
@@ -6745,7 +6798,7 @@ function createGeminiBrainService(...args) {
     let parsedResult;
     let usedApi = false;
     let modelUsed = observeBudgetCheck.allowed
-      ? cfg.model || 'gemini-4-hydrogen'
+      ? getActiveModelLabel(cfg)
       : observeBudgetCheck.reason === 'daily_budget_exhausted'
         ? 'daily-budget-guard'
         : 'offline-demo';
@@ -8156,6 +8209,15 @@ function createGeminiBrainService(...args) {
         merged.model = overrideConfig.model.trim();
       }
       if (overrideConfig.thinkingLevel) merged.thinkingLevel = overrideConfig.thinkingLevel;
+      if (typeof overrideConfig.acpCommand === 'string' && overrideConfig.acpCommand.trim()) {
+        merged.acpCommand = overrideConfig.acpCommand.trim();
+      }
+      if (typeof overrideConfig.acpArgs === 'string') {
+        merged.acpArgs = overrideConfig.acpArgs.trim();
+      }
+      if (typeof overrideConfig.acpModel === 'string') {
+        merged.acpModel = overrideConfig.acpModel.trim();
+      }
       if (
         typeof overrideConfig.apiKey === 'string' &&
         overrideConfig.apiKey.trim() &&
@@ -8166,11 +8228,11 @@ function createGeminiBrainService(...args) {
     }
 
     const startMs = Date.now();
-    if (!merged.apiKey) {
+    if (!isProviderReady(merged)) {
       return {
         ok: false,
         latencyMs: 0,
-        model: merged.model || 'gemini-4-hydrogen',
+        model: getActiveModelLabel(merged),
         error: '尚未配置 API Key，请先填入有效的 Gemini 或兼容接口密钥。',
       };
     }
@@ -8194,7 +8256,7 @@ function createGeminiBrainService(...args) {
       return {
         ok: true,
         latencyMs,
-        model: merged.model || 'gemini-4-hydrogen',
+        model: getActiveModelLabel(merged),
         reply: replyText || '星海大脑连接成功喵！',
       };
     } catch (err) {
@@ -8202,7 +8264,7 @@ function createGeminiBrainService(...args) {
       return {
         ok: false,
         latencyMs: Date.now() - startMs,
-        model: merged.model || 'gemini-4-hydrogen',
+        model: getActiveModelLabel(merged),
         error: friendly.code ? `${friendly.hint} (${String(err && err.message ? err.message : err).slice(0, 100)})` : String(err && err.message ? err.message : err),
       };
     }

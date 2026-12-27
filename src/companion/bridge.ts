@@ -121,6 +121,9 @@ export const DEFAULT_COMPANION_CONFIG: CompanionConfig = {
   model: 'gemini-4-hydrogen',
   thinkingLevel: 'low',
   temperature: 0.85,
+  acpCommand: 'agy',
+  acpArgs: 'acp --stdio',
+  acpModel: '',
 
   userName: '主人',
   petName: 'Gemini娘',
@@ -726,7 +729,9 @@ class BrowserFallbackBridge implements GeminiPetBridgeAPI {
     if (typeof this.config.apiCostSaverMode !== 'boolean') {
       this.config.apiCostSaverMode = true;
     }
-    this.config.hasApiKey = Boolean(this.config.apiKey && this.config.apiKey.trim().length > 0);
+    this.config.hasApiKey =
+      this.config.apiProvider === 'acp' ||
+      Boolean(this.config.apiKey && this.config.apiKey.trim().length > 0);
 
     const tier0 = computeAffectionTier(120);
     const defaultVitals: PetVitals = {
@@ -1565,12 +1570,18 @@ class BrowserFallbackBridge implements GeminiPetBridgeAPI {
     };
   }
 
+  public async listAcpModels(): Promise<{ ok: boolean; models: { modelId: string; name: string }[] }> {
+    return { ok: false, models: [] };
+  }
+
   public async updateConfig(patch: Partial<CompanionConfig>): Promise<CompanionConfig> {
     this.config = { ...this.config, ...patch };
     if (patch.activeOutfitId !== undefined) {
       this.config.activeOutfitId = normalizeOutfitId(patch.activeOutfitId);
     }
-    this.config.hasApiKey = Boolean(this.config.apiKey && this.config.apiKey.trim().length > 0);
+    this.config.hasApiKey =
+      this.config.apiProvider === 'acp' ||
+      Boolean(this.config.apiKey && this.config.apiKey.trim().length > 0);
     if (patch.activeOutfitId !== undefined || patch.autoOutfitEnabled !== undefined) {
       this.worldState = {
         ...this.worldState,
